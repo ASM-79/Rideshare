@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AA000005AA000005AA000005 /* Amplify in Frameworks */ = {isa = PBXBuildFile; productRef = AA000002AA000002AA000002 /* Amplify */; };
+		AA000006AA000006AA000006 /* AWSCognitoAuthPlugin in Frameworks */ = {isa = PBXBuildFile; productRef = AA000003AA000003AA000003 /* AWSCognitoAuthPlugin */; };
+		AA000007AA000007AA000007 /* AWSAPIPlugin in Frameworks */ = {isa = PBXBuildFile; productRef = AA000004AA000004AA000004 /* AWSAPIPlugin */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		062647522F7DB9FD007EE5DF /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +58,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA000005AA000005AA000005 /* Amplify in Frameworks */,
+				AA000006AA000006AA000006 /* AWSCognitoAuthPlugin in Frameworks */,
+				AA000007AA000007AA000007 /* AWSAPIPlugin in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +121,9 @@
 			);
 			name = RideShare;
 			packageProductDependencies = (
+				AA000002AA000002AA000002 /* Amplify */,
+				AA000003AA000003AA000003 /* AWSCognitoAuthPlugin */,
+				AA000004AA000004AA000004 /* AWSAPIPlugin */,
 			);
 			productName = RideShare;
 			productReference = 062647442F7DB9F7007EE5DF /* RideShare.app */;
@@ -195,6 +207,9 @@
 			);
 			mainGroup = 0626473B2F7DB9F7007EE5DF;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AA000001AA000001AA000001 /* XCRemoteSwiftPackageReference "amplify-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 062647452F7DB9F7007EE5DF /* Products */;
 			projectDirPath = "";
@@ -400,6 +415,7 @@
 				DEVELOPMENT_TEAM = XQ288W9AFB;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "RideShare needs your location to show your position on the map and match you with nearby drivers.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -432,6 +448,7 @@
 				DEVELOPMENT_TEAM = XQ288W9AFB;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "RideShare needs your location to show your position on the map and match you with nearby drivers.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -578,6 +595,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AA000001AA000001AA000001 /* XCRemoteSwiftPackageReference "amplify-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/aws-amplify/amplify-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AA000002AA000002AA000002 /* Amplify */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA000001AA000001AA000001 /* XCRemoteSwiftPackageReference "amplify-swift" */;
+			productName = Amplify;
+		};
+		AA000003AA000003AA000003 /* AWSCognitoAuthPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA000001AA000001AA000001 /* XCRemoteSwiftPackageReference "amplify-swift" */;
+			productName = AWSCognitoAuthPlugin;
+		};
+		AA000004AA000004AA000004 /* AWSAPIPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA000001AA000001AA000001 /* XCRemoteSwiftPackageReference "amplify-swift" */;
+			productName = AWSAPIPlugin;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0626473C2F7DB9F7007EE5DF /* Project object */;
 }

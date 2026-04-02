@@ -1,24 +1,10 @@
-`//
-//  ContentView.swift
-//  RideShare
-//
-//  Created by Aasheer SM on 4/1/26.
-//
-
 import SwiftUI
 
+// ContentView is no longer the entry point.
+// Entry: RideShareApp.swift → RootView → AppCoordinator
+// This file is kept to avoid breaking the Xcode target reference.
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        RootView()
     }
-}
-
-#Preview {
-    ContentView()
 }
