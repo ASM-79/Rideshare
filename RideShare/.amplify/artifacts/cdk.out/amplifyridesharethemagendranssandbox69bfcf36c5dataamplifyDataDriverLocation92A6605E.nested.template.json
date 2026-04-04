@@ -1,0 +1,2171 @@
+{
+ "Parameters": {
+  "DynamoDBModelTableReadIOPS": {
+   "Type": "Number",
+   "Default": 5,
+   "Description": "The number of read IOPS the table should support."
+  },
+  "DynamoDBModelTableWriteIOPS": {
+   "Type": "Number",
+   "Default": 5,
+   "Description": "The number of write IOPS the table should support."
+  },
+  "DynamoDBBillingMode": {
+   "Type": "String",
+   "Default": "PAY_PER_REQUEST",
+   "AllowedValues": [
+    "PAY_PER_REQUEST",
+    "PROVISIONED"
+   ],
+   "Description": "Configure @model types to create DynamoDB tables with PAY_PER_REQUEST or PROVISIONED billing modes."
+  },
+  "DynamoDBEnablePointInTimeRecovery": {
+   "Type": "String",
+   "Default": "false",
+   "AllowedValues": [
+    "true",
+    "false"
+   ],
+   "Description": "Whether to enable Point in Time Recovery on the table."
+  },
+  "DynamoDBEnableServerSideEncryption": {
+   "Type": "String",
+   "Default": "true",
+   "AllowedValues": [
+    "true",
+    "false"
+   ],
+   "Description": "Enable server side encryption powered by KMS."
+  },
+  "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResourceB6B82BE1Outputsamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableCEF853C6": {
+   "Type": "String"
+  },
+  "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId": {
+   "Type": "String"
+  },
+  "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name": {
+   "Type": "String"
+  },
+  "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef": {
+   "Type": "String"
+  },
+  "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref": {
+   "Type": "String"
+  },
+  "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef": {
+   "Type": "String"
+  }
+ },
+ "Conditions": {
+  "HasEnvironmentParameter": {
+   "Fn::Not": [
+    {
+     "Fn::Equals": [
+      "NONE",
+      "NONE"
+     ]
+    }
+   ]
+  },
+  "ShouldUsePayPerRequestBilling": {
+   "Fn::Equals": [
+    {
+     "Ref": "DynamoDBBillingMode"
+    },
+    "PAY_PER_REQUEST"
+   ]
+  },
+  "ShouldUsePointInTimeRecovery": {
+   "Fn::Equals": [
+    {
+     "Ref": "DynamoDBEnablePointInTimeRecovery"
+    },
+    "true"
+   ]
+  },
+  "CDKMetadataAvailable": {
+   "Fn::Or": [
+    {
+     "Fn::Or": [
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "af-south-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-east-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-northeast-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-northeast-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-northeast-3"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-south-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-south-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-southeast-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-southeast-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-southeast-3"
+       ]
+      }
+     ]
+    },
+    {
+     "Fn::Or": [
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-southeast-4"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ca-central-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ca-west-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "cn-north-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "cn-northwest-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-central-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-central-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-north-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-south-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-south-2"
+       ]
+      }
+     ]
+    },
+    {
+     "Fn::Or": [
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-west-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-west-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-west-3"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "il-central-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "me-central-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "me-south-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "sa-east-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "us-east-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "us-east-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "us-west-1"
+       ]
+      }
+     ]
+    },
+    {
+     "Fn::Equals": [
+      {
+       "Ref": "AWS::Region"
+      },
+      "us-west-2"
+     ]
+    }
+   ]
+  }
+ },
+ "Resources": {
+  "DriverLocationTable": {
+   "Type": "Custom::AmplifyDynamoDBTable",
+   "Properties": {
+    "ServiceToken": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResourceB6B82BE1Outputsamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableCEF853C6"
+    },
+    "tableName": {
+     "Fn::Join": [
+      "",
+      [
+       "DriverLocation-",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "-NONE"
+      ]
+     ]
+    },
+    "attributeDefinitions": [
+     {
+      "attributeName": "id",
+      "attributeType": "S"
+     }
+    ],
+    "keySchema": [
+     {
+      "attributeName": "id",
+      "keyType": "HASH"
+     }
+    ],
+    "provisionedThroughput": {
+     "Fn::If": [
+      "ShouldUsePayPerRequestBilling",
+      {
+       "Ref": "AWS::NoValue"
+      },
+      {
+       "ReadCapacityUnits": {
+        "Ref": "DynamoDBModelTableReadIOPS"
+       },
+       "WriteCapacityUnits": {
+        "Ref": "DynamoDBModelTableWriteIOPS"
+       }
+      }
+     ]
+    },
+    "sseSpecification": {
+     "sseEnabled": false
+    },
+    "streamSpecification": {
+     "streamViewType": "NEW_AND_OLD_IMAGES"
+    },
+    "deletionProtectionEnabled": false,
+    "allowDestructiveGraphqlSchemaUpdates": true,
+    "replaceTableUponGsiUpdate": true,
+    "pointInTimeRecoverySpecification": {
+     "Fn::If": [
+      "ShouldUsePointInTimeRecovery",
+      {
+       "PointInTimeRecoveryEnabled": true
+      },
+      {
+       "Ref": "AWS::NoValue"
+      }
+     ]
+    },
+    "billingMode": {
+     "Fn::If": [
+      "ShouldUsePayPerRequestBilling",
+      "PAY_PER_REQUEST",
+      {
+       "Ref": "AWS::NoValue"
+      }
+     ]
+    }
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DriverLocationTable/Default/Default"
+   }
+  },
+  "DriverLocationIAMRole12F6BA6B": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "appsync.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "Policies": [
+     {
+      "PolicyDocument": {
+       "Statement": [
+        {
+         "Action": [
+          "dynamodb:BatchGetItem",
+          "dynamodb:BatchWriteItem",
+          "dynamodb:PutItem",
+          "dynamodb:DeleteItem",
+          "dynamodb:GetItem",
+          "dynamodb:Scan",
+          "dynamodb:Query",
+          "dynamodb:UpdateItem",
+          "dynamodb:ConditionCheckItem",
+          "dynamodb:DescribeTable",
+          "dynamodb:GetRecords",
+          "dynamodb:GetShardIterator"
+         ],
+         "Effect": "Allow",
+         "Resource": [
+          {
+           "Fn::Sub": [
+            "arn:${AWS::Partition}:dynamodb:${AWS::Region}:${AWS::AccountId}:table/${tablename}",
+            {
+             "tablename": {
+              "Fn::Join": [
+               "",
+               [
+                "DriverLocation-",
+                {
+                 "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+                },
+                "-NONE"
+               ]
+              ]
+             }
+            }
+           ]
+          },
+          {
+           "Fn::Sub": [
+            "arn:${AWS::Partition}:dynamodb:${AWS::Region}:${AWS::AccountId}:table/${tablename}/*",
+            {
+             "tablename": {
+              "Fn::Join": [
+               "",
+               [
+                "DriverLocation-",
+                {
+                 "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+                },
+                "-NONE"
+               ]
+              ]
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "Version": "2012-10-17"
+      },
+      "PolicyName": "DynamoDBAccess"
+     }
+    ],
+    "RoleName": {
+     "Fn::Join": [
+      "",
+      [
+       "DriverLocationIAMRol9d0217-",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "-NONE"
+      ]
+     ]
+    },
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DriverLocationIAMRole/Resource"
+   }
+  },
+  "DriverLocationDataSource": {
+   "Type": "AWS::AppSync::DataSource",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DynamoDBConfig": {
+     "AwsRegion": {
+      "Ref": "AWS::Region"
+     },
+     "TableName": {
+      "Fn::Select": [
+       1,
+       {
+        "Fn::Split": [
+         "/",
+         {
+          "Fn::Select": [
+           5,
+           {
+            "Fn::Split": [
+             ":",
+             {
+              "Fn::GetAtt": [
+               "DriverLocationTable",
+               "TableArn"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "Name": "DriverLocationTable",
+    "ServiceRoleArn": {
+     "Fn::GetAtt": [
+      "DriverLocationIAMRole12F6BA6B",
+      "Arn"
+     ]
+    },
+    "Type": "AMAZON_DYNAMODB"
+   },
+   "DependsOn": [
+    "DriverLocationIAMRole12F6BA6B"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DriverLocationDataSource/Resource"
+   }
+  },
+  "QuerygetDriverLocationauth0FunctionQuerygetDriverLocationauth0FunctionAppSyncFunction4200FC21": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "QuerygetDriverLocationauth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/ad19b8203207ee9640ec6de0a766ea38d67ea787852a8f5d32b2423f33bdbb9d.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/QuerygetDriverLocationauth0Function/QuerygetDriverLocationauth0Function.AppSyncFunction"
+   }
+  },
+  "QuerygetDriverLocationpostAuth0FunctionQuerygetDriverLocationpostAuth0FunctionAppSyncFunction8A816346": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "QuerygetDriverLocationpostAuth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/c1721bcd774e27c514d3454b5be4f9bdd094c0161b57ddf053d618e3b0086a77.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/QuerygetDriverLocationpostAuth0Function/QuerygetDriverLocationpostAuth0Function.AppSyncFunction"
+   }
+  },
+  "QueryGetDriverLocationDataResolverFnQueryGetDriverLocationDataResolverFnAppSyncFunction03EEF174": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Fn::GetAtt": [
+      "DriverLocationDataSource",
+      "Name"
+     ]
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "QueryGetDriverLocationDataResolverFn",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/08f4d557693d96c1a4efba0f9dc91330e4b19772fd5477c156468843e3d9cb5e.vtl"
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/4c6a2d29f01c6091bd1d9afe16e5849d456c96f17c3b215938c8067399532719.vtl"
+    }
+   },
+   "DependsOn": [
+    "DriverLocationDataSource"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/QueryGetDriverLocationDataResolverFn/QueryGetDriverLocationDataResolverFn.AppSyncFunction"
+   }
+  },
+  "GetDriverLocationResolver": {
+   "Type": "AWS::AppSync::Resolver",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "FieldName": "getDriverLocation",
+    "Kind": "PIPELINE",
+    "PipelineConfig": {
+     "Functions": [
+      {
+       "Fn::GetAtt": [
+        "QuerygetDriverLocationauth0FunctionQuerygetDriverLocationauth0FunctionAppSyncFunction4200FC21",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "QuerygetDriverLocationpostAuth0FunctionQuerygetDriverLocationpostAuth0FunctionAppSyncFunction8A816346",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "QueryGetDriverLocationDataResolverFnQueryGetDriverLocationDataResolverFnAppSyncFunction03EEF174",
+        "FunctionId"
+       ]
+      }
+     ]
+    },
+    "RequestMappingTemplate": {
+     "Fn::Join": [
+      "",
+      [
+       "$util.qr($ctx.stash.put(\"typeName\", \"Query\"))\n$util.qr($ctx.stash.put(\"fieldName\", \"getDriverLocation\"))\n$util.qr($ctx.stash.put(\"conditions\", []))\n$util.qr($ctx.stash.put(\"metadata\", {}))\n$util.qr($ctx.stash.metadata.put(\"dataSourceType\", \"AMAZON_DYNAMODB\"))\n$util.qr($ctx.stash.metadata.put(\"apiId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"connectionAttributes\", {}))\n$util.qr($ctx.stash.put(\"tableName\", \"",
+       {
+        "Fn::Select": [
+         1,
+         {
+          "Fn::Split": [
+           "/",
+           {
+            "Fn::Select": [
+             5,
+             {
+              "Fn::Split": [
+               ":",
+               {
+                "Fn::GetAtt": [
+                 "DriverLocationTable",
+                 "TableArn"
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"authRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"unauthRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"identityPoolId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"adminRoles\", []))\n$util.toJson({})"
+      ]
+     ]
+    },
+    "ResponseMappingTemplate": "$util.toJson($ctx.prev.result)",
+    "TypeName": "Query"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/queryGetDriverLocationResolver"
+   }
+  },
+  "QuerylistDriverLocationsauth0FunctionQuerylistDriverLocationsauth0FunctionAppSyncFunctionAB386006": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "QuerylistDriverLocationsauth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/ad19b8203207ee9640ec6de0a766ea38d67ea787852a8f5d32b2423f33bdbb9d.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/QuerylistDriverLocationsauth0Function/QuerylistDriverLocationsauth0Function.AppSyncFunction"
+   }
+  },
+  "QuerylistDriverLocationspostAuth0FunctionQuerylistDriverLocationspostAuth0FunctionAppSyncFunctionEA433DAC": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "QuerylistDriverLocationspostAuth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/c1721bcd774e27c514d3454b5be4f9bdd094c0161b57ddf053d618e3b0086a77.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/QuerylistDriverLocationspostAuth0Function/QuerylistDriverLocationspostAuth0Function.AppSyncFunction"
+   }
+  },
+  "QueryListDriverLocationsDataResolverFnQueryListDriverLocationsDataResolverFnAppSyncFunction6691264A": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Fn::GetAtt": [
+      "DriverLocationDataSource",
+      "Name"
+     ]
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "QueryListDriverLocationsDataResolverFn",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/9fcbe070ecd3023c5bf5b966fa9584757db9762eef123bad0820bd87591b2174.vtl"
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/cc01911d0269d4080ea57505dc445dfc315ef7ad85d3d9d4ea1357858bff451d.vtl"
+    }
+   },
+   "DependsOn": [
+    "DriverLocationDataSource"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/QueryListDriverLocationsDataResolverFn/QueryListDriverLocationsDataResolverFn.AppSyncFunction"
+   }
+  },
+  "ListDriverLocationResolver": {
+   "Type": "AWS::AppSync::Resolver",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "FieldName": "listDriverLocations",
+    "Kind": "PIPELINE",
+    "PipelineConfig": {
+     "Functions": [
+      {
+       "Fn::GetAtt": [
+        "QuerylistDriverLocationsauth0FunctionQuerylistDriverLocationsauth0FunctionAppSyncFunctionAB386006",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "QuerylistDriverLocationspostAuth0FunctionQuerylistDriverLocationspostAuth0FunctionAppSyncFunctionEA433DAC",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "QueryListDriverLocationsDataResolverFnQueryListDriverLocationsDataResolverFnAppSyncFunction6691264A",
+        "FunctionId"
+       ]
+      }
+     ]
+    },
+    "RequestMappingTemplate": {
+     "Fn::Join": [
+      "",
+      [
+       "$util.qr($ctx.stash.put(\"typeName\", \"Query\"))\n$util.qr($ctx.stash.put(\"fieldName\", \"listDriverLocations\"))\n$util.qr($ctx.stash.put(\"conditions\", []))\n$util.qr($ctx.stash.put(\"metadata\", {}))\n$util.qr($ctx.stash.metadata.put(\"dataSourceType\", \"AMAZON_DYNAMODB\"))\n$util.qr($ctx.stash.metadata.put(\"apiId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"connectionAttributes\", {}))\n$util.qr($ctx.stash.put(\"tableName\", \"",
+       {
+        "Fn::Select": [
+         1,
+         {
+          "Fn::Split": [
+           "/",
+           {
+            "Fn::Select": [
+             5,
+             {
+              "Fn::Split": [
+               ":",
+               {
+                "Fn::GetAtt": [
+                 "DriverLocationTable",
+                 "TableArn"
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"authRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"unauthRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"identityPoolId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"adminRoles\", []))\n$util.toJson({})"
+      ]
+     ]
+    },
+    "ResponseMappingTemplate": "$util.toJson($ctx.prev.result)",
+    "TypeName": "Query"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/queryListDriverLocationsResolver"
+   }
+  },
+  "MutationcreateDriverLocationinit0FunctionMutationcreateDriverLocationinit0FunctionAppSyncFunction536DD9F6": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "MutationcreateDriverLocationinit0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/a183ddccbd956316c38ef97177b8f088ef0826f62023323f5ae6053d348ccffc.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationcreateDriverLocationinit0Function/MutationcreateDriverLocationinit0Function.AppSyncFunction"
+   }
+  },
+  "MutationcreateDriverLocationauth0FunctionMutationcreateDriverLocationauth0FunctionAppSyncFunction6088B25B": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "MutationcreateDriverLocationauth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/86a6c3547f3b0057cdf53f0fa7fecb21294e1a7b738c6c32fcf8982e4e74fb9b.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationcreateDriverLocationauth0Function/MutationcreateDriverLocationauth0Function.AppSyncFunction"
+   }
+  },
+  "MutationcreateDriverLocationpostAuth0FunctionMutationcreateDriverLocationpostAuth0FunctionAppSyncFunctionD3AE7A3D": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "MutationcreateDriverLocationpostAuth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/c1721bcd774e27c514d3454b5be4f9bdd094c0161b57ddf053d618e3b0086a77.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationcreateDriverLocationpostAuth0Function/MutationcreateDriverLocationpostAuth0Function.AppSyncFunction"
+   }
+  },
+  "MutationCreateDriverLocationDataResolverFnMutationCreateDriverLocationDataResolverFnAppSyncFunction92755C8D": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Fn::GetAtt": [
+      "DriverLocationDataSource",
+      "Name"
+     ]
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "MutationCreateDriverLocationDataResolverFn",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/602f2e6d8ad3244d551861c0937dcf0b13f51e7fba3da2c8e56a45422fdd1f57.vtl"
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/f4a52b72209a9dfa197b5e7367a5c378c5bb86de6e29ddd9e48b49a3fe54b249.vtl"
+    }
+   },
+   "DependsOn": [
+    "DriverLocationDataSource"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationCreateDriverLocationDataResolverFn/MutationCreateDriverLocationDataResolverFn.AppSyncFunction"
+   }
+  },
+  "CreateDriverLocationResolver": {
+   "Type": "AWS::AppSync::Resolver",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "FieldName": "createDriverLocation",
+    "Kind": "PIPELINE",
+    "PipelineConfig": {
+     "Functions": [
+      {
+       "Fn::GetAtt": [
+        "MutationcreateDriverLocationinit0FunctionMutationcreateDriverLocationinit0FunctionAppSyncFunction536DD9F6",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "MutationcreateDriverLocationauth0FunctionMutationcreateDriverLocationauth0FunctionAppSyncFunction6088B25B",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "MutationcreateDriverLocationpostAuth0FunctionMutationcreateDriverLocationpostAuth0FunctionAppSyncFunctionD3AE7A3D",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "MutationCreateDriverLocationDataResolverFnMutationCreateDriverLocationDataResolverFnAppSyncFunction92755C8D",
+        "FunctionId"
+       ]
+      }
+     ]
+    },
+    "RequestMappingTemplate": {
+     "Fn::Join": [
+      "",
+      [
+       "$util.qr($ctx.stash.put(\"typeName\", \"Mutation\"))\n$util.qr($ctx.stash.put(\"fieldName\", \"createDriverLocation\"))\n$util.qr($ctx.stash.put(\"conditions\", []))\n$util.qr($ctx.stash.put(\"metadata\", {}))\n$util.qr($ctx.stash.metadata.put(\"dataSourceType\", \"AMAZON_DYNAMODB\"))\n$util.qr($ctx.stash.metadata.put(\"apiId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"connectionAttributes\", {}))\n$util.qr($ctx.stash.put(\"tableName\", \"",
+       {
+        "Fn::Select": [
+         1,
+         {
+          "Fn::Split": [
+           "/",
+           {
+            "Fn::Select": [
+             5,
+             {
+              "Fn::Split": [
+               ":",
+               {
+                "Fn::GetAtt": [
+                 "DriverLocationTable",
+                 "TableArn"
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"authRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"unauthRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"identityPoolId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"adminRoles\", []))\n$util.toJson({})"
+      ]
+     ]
+    },
+    "ResponseMappingTemplate": "$util.toJson($ctx.prev.result)",
+    "TypeName": "Mutation"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/mutationCreateDriverLocationResolver"
+   }
+  },
+  "MutationupdateDriverLocationinit0FunctionMutationupdateDriverLocationinit0FunctionAppSyncFunction8940CBFE": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "MutationupdateDriverLocationinit0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/06db846fd14e6fc371f22b12b5545ba8e2dbfeda85d8c8d586c71c282166657b.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationupdateDriverLocationinit0Function/MutationupdateDriverLocationinit0Function.AppSyncFunction"
+   }
+  },
+  "MutationupdateDriverLocationauth0FunctionMutationupdateDriverLocationauth0FunctionAppSyncFunction72C99427": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Fn::GetAtt": [
+      "DriverLocationDataSource",
+      "Name"
+     ]
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "MutationupdateDriverLocationauth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/1f5fed297da9c32ae3af922bf3a38ccf23b956078887d16891ec06c20c64722c.vtl"
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/74b6defb47aa46c5db7324ddec7e81bc3e8e6d330d81e37ff7b3c73968a04579.vtl"
+    }
+   },
+   "DependsOn": [
+    "DriverLocationDataSource"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationupdateDriverLocationauth0Function/MutationupdateDriverLocationauth0Function.AppSyncFunction"
+   }
+  },
+  "MutationupdateDriverLocationpostAuth0FunctionMutationupdateDriverLocationpostAuth0FunctionAppSyncFunctionDEB6B4F2": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "MutationupdateDriverLocationpostAuth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/c1721bcd774e27c514d3454b5be4f9bdd094c0161b57ddf053d618e3b0086a77.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationupdateDriverLocationpostAuth0Function/MutationupdateDriverLocationpostAuth0Function.AppSyncFunction"
+   }
+  },
+  "MutationUpdateDriverLocationDataResolverFnMutationUpdateDriverLocationDataResolverFnAppSyncFunction96F869FC": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Fn::GetAtt": [
+      "DriverLocationDataSource",
+      "Name"
+     ]
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "MutationUpdateDriverLocationDataResolverFn",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/474bf0776ec2164a13191d1a0a9e057154931e4918fea5086f49850d02a5371b.vtl"
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/f4a52b72209a9dfa197b5e7367a5c378c5bb86de6e29ddd9e48b49a3fe54b249.vtl"
+    }
+   },
+   "DependsOn": [
+    "DriverLocationDataSource"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationUpdateDriverLocationDataResolverFn/MutationUpdateDriverLocationDataResolverFn.AppSyncFunction"
+   }
+  },
+  "UpdateDriverLocationResolver": {
+   "Type": "AWS::AppSync::Resolver",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "FieldName": "updateDriverLocation",
+    "Kind": "PIPELINE",
+    "PipelineConfig": {
+     "Functions": [
+      {
+       "Fn::GetAtt": [
+        "MutationupdateDriverLocationinit0FunctionMutationupdateDriverLocationinit0FunctionAppSyncFunction8940CBFE",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "MutationupdateDriverLocationauth0FunctionMutationupdateDriverLocationauth0FunctionAppSyncFunction72C99427",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "MutationupdateDriverLocationpostAuth0FunctionMutationupdateDriverLocationpostAuth0FunctionAppSyncFunctionDEB6B4F2",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "MutationUpdateDriverLocationDataResolverFnMutationUpdateDriverLocationDataResolverFnAppSyncFunction96F869FC",
+        "FunctionId"
+       ]
+      }
+     ]
+    },
+    "RequestMappingTemplate": {
+     "Fn::Join": [
+      "",
+      [
+       "$util.qr($ctx.stash.put(\"typeName\", \"Mutation\"))\n$util.qr($ctx.stash.put(\"fieldName\", \"updateDriverLocation\"))\n$util.qr($ctx.stash.put(\"conditions\", []))\n$util.qr($ctx.stash.put(\"metadata\", {}))\n$util.qr($ctx.stash.metadata.put(\"dataSourceType\", \"AMAZON_DYNAMODB\"))\n$util.qr($ctx.stash.metadata.put(\"apiId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"connectionAttributes\", {}))\n$util.qr($ctx.stash.put(\"tableName\", \"",
+       {
+        "Fn::Select": [
+         1,
+         {
+          "Fn::Split": [
+           "/",
+           {
+            "Fn::Select": [
+             5,
+             {
+              "Fn::Split": [
+               ":",
+               {
+                "Fn::GetAtt": [
+                 "DriverLocationTable",
+                 "TableArn"
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"authRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"unauthRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"identityPoolId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"adminRoles\", []))\n$util.toJson({})"
+      ]
+     ]
+    },
+    "ResponseMappingTemplate": "$util.toJson($ctx.prev.result)",
+    "TypeName": "Mutation"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/mutationUpdateDriverLocationResolver"
+   }
+  },
+  "MutationdeleteDriverLocationauth0FunctionMutationdeleteDriverLocationauth0FunctionAppSyncFunction7F262F48": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Fn::GetAtt": [
+      "DriverLocationDataSource",
+      "Name"
+     ]
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "MutationdeleteDriverLocationauth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/1f5fed297da9c32ae3af922bf3a38ccf23b956078887d16891ec06c20c64722c.vtl"
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/867fb7d7eb8e4127b6d0136b82c5c3f74a52eb410297086859986f8e7e4b02aa.vtl"
+    }
+   },
+   "DependsOn": [
+    "DriverLocationDataSource"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationdeleteDriverLocationauth0Function/MutationdeleteDriverLocationauth0Function.AppSyncFunction"
+   }
+  },
+  "MutationdeleteDriverLocationpostAuth0FunctionMutationdeleteDriverLocationpostAuth0FunctionAppSyncFunctionD757A195": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "MutationdeleteDriverLocationpostAuth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/c1721bcd774e27c514d3454b5be4f9bdd094c0161b57ddf053d618e3b0086a77.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationdeleteDriverLocationpostAuth0Function/MutationdeleteDriverLocationpostAuth0Function.AppSyncFunction"
+   }
+  },
+  "MutationDeleteDriverLocationDataResolverFnMutationDeleteDriverLocationDataResolverFnAppSyncFunctionCA9A1126": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Fn::GetAtt": [
+      "DriverLocationDataSource",
+      "Name"
+     ]
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "MutationDeleteDriverLocationDataResolverFn",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/4f7907d1209a2c9953a0c053df402c634e359546d70c7cc5c2e8e21ea734880f.vtl"
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/f4a52b72209a9dfa197b5e7367a5c378c5bb86de6e29ddd9e48b49a3fe54b249.vtl"
+    }
+   },
+   "DependsOn": [
+    "DriverLocationDataSource"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationDeleteDriverLocationDataResolverFn/MutationDeleteDriverLocationDataResolverFn.AppSyncFunction"
+   }
+  },
+  "DeleteDriverLocationResolver": {
+   "Type": "AWS::AppSync::Resolver",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "FieldName": "deleteDriverLocation",
+    "Kind": "PIPELINE",
+    "PipelineConfig": {
+     "Functions": [
+      {
+       "Fn::GetAtt": [
+        "MutationdeleteDriverLocationauth0FunctionMutationdeleteDriverLocationauth0FunctionAppSyncFunction7F262F48",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "MutationdeleteDriverLocationpostAuth0FunctionMutationdeleteDriverLocationpostAuth0FunctionAppSyncFunctionD757A195",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "MutationDeleteDriverLocationDataResolverFnMutationDeleteDriverLocationDataResolverFnAppSyncFunctionCA9A1126",
+        "FunctionId"
+       ]
+      }
+     ]
+    },
+    "RequestMappingTemplate": {
+     "Fn::Join": [
+      "",
+      [
+       "$util.qr($ctx.stash.put(\"typeName\", \"Mutation\"))\n$util.qr($ctx.stash.put(\"fieldName\", \"deleteDriverLocation\"))\n$util.qr($ctx.stash.put(\"conditions\", []))\n$util.qr($ctx.stash.put(\"metadata\", {}))\n$util.qr($ctx.stash.metadata.put(\"dataSourceType\", \"AMAZON_DYNAMODB\"))\n$util.qr($ctx.stash.metadata.put(\"apiId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"connectionAttributes\", {}))\n$util.qr($ctx.stash.put(\"tableName\", \"",
+       {
+        "Fn::Select": [
+         1,
+         {
+          "Fn::Split": [
+           "/",
+           {
+            "Fn::Select": [
+             5,
+             {
+              "Fn::Split": [
+               ":",
+               {
+                "Fn::GetAtt": [
+                 "DriverLocationTable",
+                 "TableArn"
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"authRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"unauthRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"identityPoolId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"adminRoles\", []))\n$util.toJson({})"
+      ]
+     ]
+    },
+    "ResponseMappingTemplate": "$util.toJson($ctx.prev.result)",
+    "TypeName": "Mutation"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/mutationDeleteDriverLocationResolver"
+   }
+  },
+  "SubscriptiononCreateDriverLocationauth0FunctionSubscriptiononCreateDriverLocationauth0FunctionAppSyncFunctionF46F3226": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "SubscriptiononCreateDriverLocationauth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/7313b9d304b42b31f7779d73251565621f911cf233e53cca2c808036bda639cc.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptiononCreateDriverLocationauth0Function/SubscriptiononCreateDriverLocationauth0Function.AppSyncFunction"
+   }
+  },
+  "SubscriptiononCreateDriverLocationpostAuth0FunctionSubscriptiononCreateDriverLocationpostAuth0FunctionAppSyncFunctionBF3BEC31": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "SubscriptiononCreateDriverLocationpostAuth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/c1721bcd774e27c514d3454b5be4f9bdd094c0161b57ddf053d618e3b0086a77.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptiononCreateDriverLocationpostAuth0Function/SubscriptiononCreateDriverLocationpostAuth0Function.AppSyncFunction"
+   }
+  },
+  "SubscriptionOnCreateDriverLocationDataResolverFnSubscriptionOnCreateDriverLocationDataResolverFnAppSyncFunctionD4601F7A": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "SubscriptionOnCreateDriverLocationDataResolverFn",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/fe3c43ada4b9d681a5e2312663ef7a73386424d73b73e51f8e2e9d4b50f7c502.vtl"
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/e0cff47fb007f0bbf2a4e43ca256d6aa7ec109821769fd79fa7c5e83f0e7f9fc.vtl"
+    }
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptionOnCreateDriverLocationDataResolverFn/SubscriptionOnCreateDriverLocationDataResolverFn.AppSyncFunction"
+   }
+  },
+  "SubscriptiononCreateDriverLocationResolver": {
+   "Type": "AWS::AppSync::Resolver",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "FieldName": "onCreateDriverLocation",
+    "Kind": "PIPELINE",
+    "PipelineConfig": {
+     "Functions": [
+      {
+       "Fn::GetAtt": [
+        "SubscriptiononCreateDriverLocationauth0FunctionSubscriptiononCreateDriverLocationauth0FunctionAppSyncFunctionF46F3226",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "SubscriptiononCreateDriverLocationpostAuth0FunctionSubscriptiononCreateDriverLocationpostAuth0FunctionAppSyncFunctionBF3BEC31",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "SubscriptionOnCreateDriverLocationDataResolverFnSubscriptionOnCreateDriverLocationDataResolverFnAppSyncFunctionD4601F7A",
+        "FunctionId"
+       ]
+      }
+     ]
+    },
+    "RequestMappingTemplate": {
+     "Fn::Join": [
+      "",
+      [
+       "$util.qr($ctx.stash.put(\"typeName\", \"Subscription\"))\n$util.qr($ctx.stash.put(\"fieldName\", \"onCreateDriverLocation\"))\n$util.qr($ctx.stash.put(\"conditions\", []))\n$util.qr($ctx.stash.put(\"metadata\", {}))\n$util.qr($ctx.stash.metadata.put(\"dataSourceType\", \"NONE\"))\n$util.qr($ctx.stash.metadata.put(\"apiId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"connectionAttributes\", {}))\n\n$util.qr($ctx.stash.put(\"authRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"unauthRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"identityPoolId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"adminRoles\", []))\n$util.toJson({})"
+      ]
+     ]
+    },
+    "ResponseMappingTemplate": "$util.toJson($ctx.prev.result)",
+    "TypeName": "Subscription"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/subscriptionOnCreateDriverLocationResolver"
+   }
+  },
+  "SubscriptiononUpdateDriverLocationauth0FunctionSubscriptiononUpdateDriverLocationauth0FunctionAppSyncFunctionFA989B73": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "SubscriptiononUpdateDriverLocationauth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/7313b9d304b42b31f7779d73251565621f911cf233e53cca2c808036bda639cc.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptiononUpdateDriverLocationauth0Function/SubscriptiononUpdateDriverLocationauth0Function.AppSyncFunction"
+   }
+  },
+  "SubscriptiononUpdateDriverLocationpostAuth0FunctionSubscriptiononUpdateDriverLocationpostAuth0FunctionAppSyncFunctionAE59F544": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "SubscriptiononUpdateDriverLocationpostAuth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/c1721bcd774e27c514d3454b5be4f9bdd094c0161b57ddf053d618e3b0086a77.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptiononUpdateDriverLocationpostAuth0Function/SubscriptiononUpdateDriverLocationpostAuth0Function.AppSyncFunction"
+   }
+  },
+  "SubscriptionOnUpdateDriverLocationDataResolverFnSubscriptionOnUpdateDriverLocationDataResolverFnAppSyncFunctionE6421C9E": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "SubscriptionOnUpdateDriverLocationDataResolverFn",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/fe3c43ada4b9d681a5e2312663ef7a73386424d73b73e51f8e2e9d4b50f7c502.vtl"
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/e0cff47fb007f0bbf2a4e43ca256d6aa7ec109821769fd79fa7c5e83f0e7f9fc.vtl"
+    }
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptionOnUpdateDriverLocationDataResolverFn/SubscriptionOnUpdateDriverLocationDataResolverFn.AppSyncFunction"
+   }
+  },
+  "SubscriptiononUpdateDriverLocationResolver": {
+   "Type": "AWS::AppSync::Resolver",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "FieldName": "onUpdateDriverLocation",
+    "Kind": "PIPELINE",
+    "PipelineConfig": {
+     "Functions": [
+      {
+       "Fn::GetAtt": [
+        "SubscriptiononUpdateDriverLocationauth0FunctionSubscriptiononUpdateDriverLocationauth0FunctionAppSyncFunctionFA989B73",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "SubscriptiononUpdateDriverLocationpostAuth0FunctionSubscriptiononUpdateDriverLocationpostAuth0FunctionAppSyncFunctionAE59F544",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "SubscriptionOnUpdateDriverLocationDataResolverFnSubscriptionOnUpdateDriverLocationDataResolverFnAppSyncFunctionE6421C9E",
+        "FunctionId"
+       ]
+      }
+     ]
+    },
+    "RequestMappingTemplate": {
+     "Fn::Join": [
+      "",
+      [
+       "$util.qr($ctx.stash.put(\"typeName\", \"Subscription\"))\n$util.qr($ctx.stash.put(\"fieldName\", \"onUpdateDriverLocation\"))\n$util.qr($ctx.stash.put(\"conditions\", []))\n$util.qr($ctx.stash.put(\"metadata\", {}))\n$util.qr($ctx.stash.metadata.put(\"dataSourceType\", \"NONE\"))\n$util.qr($ctx.stash.metadata.put(\"apiId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"connectionAttributes\", {}))\n\n$util.qr($ctx.stash.put(\"authRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"unauthRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"identityPoolId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"adminRoles\", []))\n$util.toJson({})"
+      ]
+     ]
+    },
+    "ResponseMappingTemplate": "$util.toJson($ctx.prev.result)",
+    "TypeName": "Subscription"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/subscriptionOnUpdateDriverLocationResolver"
+   }
+  },
+  "SubscriptiononDeleteDriverLocationauth0FunctionSubscriptiononDeleteDriverLocationauth0FunctionAppSyncFunction53334233": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "SubscriptiononDeleteDriverLocationauth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/7313b9d304b42b31f7779d73251565621f911cf233e53cca2c808036bda639cc.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptiononDeleteDriverLocationauth0Function/SubscriptiononDeleteDriverLocationauth0Function.AppSyncFunction"
+   }
+  },
+  "SubscriptiononDeleteDriverLocationpostAuth0FunctionSubscriptiononDeleteDriverLocationpostAuth0FunctionAppSyncFunctionBC8664BC": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "SubscriptiononDeleteDriverLocationpostAuth0Function",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/c1721bcd774e27c514d3454b5be4f9bdd094c0161b57ddf053d618e3b0086a77.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptiononDeleteDriverLocationpostAuth0Function/SubscriptiononDeleteDriverLocationpostAuth0Function.AppSyncFunction"
+   }
+  },
+  "SubscriptionOnDeleteDriverLocationDataResolverFnSubscriptionOnDeleteDriverLocationDataResolverFnAppSyncFunction46D6CD0B": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "SubscriptionOnDeleteDriverLocationDataResolverFn",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/fe3c43ada4b9d681a5e2312663ef7a73386424d73b73e51f8e2e9d4b50f7c502.vtl"
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/e0cff47fb007f0bbf2a4e43ca256d6aa7ec109821769fd79fa7c5e83f0e7f9fc.vtl"
+    }
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptionOnDeleteDriverLocationDataResolverFn/SubscriptionOnDeleteDriverLocationDataResolverFn.AppSyncFunction"
+   }
+  },
+  "SubscriptiononDeleteDriverLocationResolver": {
+   "Type": "AWS::AppSync::Resolver",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "FieldName": "onDeleteDriverLocation",
+    "Kind": "PIPELINE",
+    "PipelineConfig": {
+     "Functions": [
+      {
+       "Fn::GetAtt": [
+        "SubscriptiononDeleteDriverLocationauth0FunctionSubscriptiononDeleteDriverLocationauth0FunctionAppSyncFunction53334233",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "SubscriptiononDeleteDriverLocationpostAuth0FunctionSubscriptiononDeleteDriverLocationpostAuth0FunctionAppSyncFunctionBC8664BC",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "SubscriptionOnDeleteDriverLocationDataResolverFnSubscriptionOnDeleteDriverLocationDataResolverFnAppSyncFunction46D6CD0B",
+        "FunctionId"
+       ]
+      }
+     ]
+    },
+    "RequestMappingTemplate": {
+     "Fn::Join": [
+      "",
+      [
+       "$util.qr($ctx.stash.put(\"typeName\", \"Subscription\"))\n$util.qr($ctx.stash.put(\"fieldName\", \"onDeleteDriverLocation\"))\n$util.qr($ctx.stash.put(\"conditions\", []))\n$util.qr($ctx.stash.put(\"metadata\", {}))\n$util.qr($ctx.stash.metadata.put(\"dataSourceType\", \"NONE\"))\n$util.qr($ctx.stash.metadata.put(\"apiId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"connectionAttributes\", {}))\n\n$util.qr($ctx.stash.put(\"authRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"unauthRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"identityPoolId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"adminRoles\", []))\n$util.toJson({})"
+      ]
+     ]
+    },
+    "ResponseMappingTemplate": "$util.toJson($ctx.prev.result)",
+    "TypeName": "Subscription"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/subscriptionOnDeleteDriverLocationResolver"
+   }
+  },
+  "DriverLocationOwnerDataResolverFnDriverLocationOwnerDataResolverFnAppSyncFunctionED9E53A3": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "DriverLocationOwnerDataResolverFn",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/041534e5fd916595f752318f161512d7c7f83b9f2cf32d0f0be381c12253ff68.vtl"
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/064303962e481067b44300212516363b99aaee539b6bafaf756fdd83ff0b60f0.vtl"
+    }
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DriverLocationOwnerDataResolverFn/DriverLocationOwnerDataResolverFn.AppSyncFunction"
+   }
+  },
+  "DriverLocationownerResolver": {
+   "Type": "AWS::AppSync::Resolver",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+    },
+    "FieldName": "owner",
+    "Kind": "PIPELINE",
+    "PipelineConfig": {
+     "Functions": [
+      {
+       "Fn::GetAtt": [
+        "DriverLocationOwnerDataResolverFnDriverLocationOwnerDataResolverFnAppSyncFunctionED9E53A3",
+        "FunctionId"
+       ]
+      }
+     ]
+    },
+    "RequestMappingTemplate": {
+     "Fn::Join": [
+      "",
+      [
+       "$util.qr($ctx.stash.put(\"typeName\", \"DriverLocation\"))\n$util.qr($ctx.stash.put(\"fieldName\", \"owner\"))\n$util.qr($ctx.stash.put(\"conditions\", []))\n$util.qr($ctx.stash.put(\"metadata\", {}))\n$util.qr($ctx.stash.metadata.put(\"dataSourceType\", \"NONE\"))\n$util.qr($ctx.stash.metadata.put(\"apiId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"connectionAttributes\", {}))\n\n$util.qr($ctx.stash.put(\"authRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"unauthRole\", \"arn:",
+       {
+        "Ref": "AWS::Partition"
+       },
+       ":sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"identityPoolId\", \"",
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"adminRoles\", []))\n$util.toJson({})"
+      ]
+     ]
+    },
+    "ResponseMappingTemplate": "$util.toJson($ctx.prev.result)",
+    "TypeName": "DriverLocation"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/driverLocationOwnerResolver"
+   }
+  },
+  "CDKMetadata": {
+   "Type": "AWS::CDK::Metadata",
+   "Properties": {
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/1WPQU/DMAyFf8vuqREdSFxZK46AOu6Tm7hV1iapYmdoqvrfaTo0xOn5yU/Pn0so90/wuMNvLrQZitG2ML8TC5mjoB5U1flPjOhIKGZTBW+s2OBVQxxS1KSqxBLcn+38fV5rT7O5enTBtPCF7UgHZFIWHcxNGG/pVReF08RXr2Gut3jd1ih4vFf+d2/J6wyx0nS2TxE3ot/L44Xionh/QmYShtcsq4dD0gNJBlhy9iPJlERt6/XZ3vp+UT4YgjM/XMpneIFyd2Zri5i8WEfQ3PQH9trKWzUBAAA="
+   },
+   "Metadata": {
+    "aws:cdk:path": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/CDKMetadata/Default"
+   },
+   "Condition": "CDKMetadataAvailable"
+  }
+ },
+ "Outputs": {
+  "GetAttDriverLocationTableStreamArn": {
+   "Description": "Your DynamoDB table StreamArn.",
+   "Value": {
+    "Fn::GetAtt": [
+     "DriverLocationTable",
+     "TableStreamArn"
+    ]
+   },
+   "Export": {
+    "Name": {
+     "Fn::Join": [
+      ":",
+      [
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "GetAtt:DriverLocationTable:StreamArn"
+      ]
+     ]
+    }
+   }
+  },
+  "GetAttDriverLocationTableName": {
+   "Description": "Your DynamoDB table name.",
+   "Value": {
+    "Fn::Join": [
+     "",
+     [
+      "DriverLocation-",
+      {
+       "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+      },
+      "-NONE"
+     ]
+    ]
+   },
+   "Export": {
+    "Name": {
+     "Fn::Join": [
+      ":",
+      [
+       {
+        "Ref": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+       },
+       "GetAtt:DriverLocationTable:Name"
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

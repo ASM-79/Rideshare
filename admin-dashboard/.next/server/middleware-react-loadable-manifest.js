@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST='{"app/dashboard/simulate/SimulationMap.tsx -> leaflet":{"id":7691,"files":["static/chunks/d0deef33.afff9b3bf7059c8b.js"]},"app/dashboard/simulate/page.tsx -> ./SimulationMap":{"id":6510,"files":["static/chunks/510.dbcf22f20e1f8ef7.js"]}}';

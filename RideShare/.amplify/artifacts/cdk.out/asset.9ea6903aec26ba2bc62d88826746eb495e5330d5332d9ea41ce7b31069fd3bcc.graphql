@@ -1,0 +1,678 @@
+enum UserRole {
+  RIDER
+  DRIVER
+}
+
+enum RequestStatus {
+  REQUESTED
+  MATCHED
+  CANCELLED
+}
+
+enum RideStatus {
+  MATCHED
+  DRIVER_EN_ROUTE
+  IN_PROGRESS
+  COMPLETED
+}
+
+type User @aws_iam @aws_cognito_user_pools {
+  email: String!
+  name: String!
+  role: UserRole!
+  phone: String
+  id: ID!
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+  owner: String
+}
+
+type DriverProfile @aws_iam @aws_cognito_user_pools {
+  userId: String!
+  isOnline: Boolean!
+  vehicleMake: String!
+  vehicleModel: String!
+  vehiclePlate: String!
+  rating: Float
+  totalRides: Int
+  id: ID!
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+  owner: String
+}
+
+type RideRequest @aws_iam @aws_cognito_user_pools {
+  riderId: String!
+  originLat: Float!
+  originLng: Float!
+  originAddress: String!
+  destLat: Float!
+  destLng: Float!
+  destAddress: String!
+  status: RequestStatus!
+  id: ID!
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+  owner: String
+}
+
+type Ride @aws_iam @aws_cognito_user_pools {
+  rideRequestId: String!
+  driverId: String!
+  riderId: String!
+  status: RideStatus!
+  driverETA: Int
+  startedAt: AWSDateTime
+  completedAt: AWSDateTime
+  fareEstimate: Float
+  id: ID!
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+}
+
+type DriverLocation @aws_iam @aws_cognito_user_pools {
+  driverId: String!
+  lat: Float!
+  lng: Float!
+  heading: Float
+  id: ID!
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+  owner: String
+}
+
+input AmplifyAIConversationTurnErrorInput {
+  errorType: String!
+  message: String!
+}
+
+input ModelStringInput {
+  ne: String
+  eq: String
+  le: String
+  lt: String
+  ge: String
+  gt: String
+  contains: String
+  notContains: String
+  between: [String]
+  beginsWith: String
+  attributeExists: Boolean
+  attributeType: ModelAttributeTypes
+  size: ModelSizeInput
+}
+
+input ModelIntInput {
+  ne: Int
+  eq: Int
+  le: Int
+  lt: Int
+  ge: Int
+  gt: Int
+  between: [Int]
+  attributeExists: Boolean
+  attributeType: ModelAttributeTypes
+}
+
+input ModelFloatInput {
+  ne: Float
+  eq: Float
+  le: Float
+  lt: Float
+  ge: Float
+  gt: Float
+  between: [Float]
+  attributeExists: Boolean
+  attributeType: ModelAttributeTypes
+}
+
+input ModelBooleanInput {
+  ne: Boolean
+  eq: Boolean
+  attributeExists: Boolean
+  attributeType: ModelAttributeTypes
+}
+
+input ModelIDInput {
+  ne: ID
+  eq: ID
+  le: ID
+  lt: ID
+  ge: ID
+  gt: ID
+  contains: ID
+  notContains: ID
+  between: [ID]
+  beginsWith: ID
+  attributeExists: Boolean
+  attributeType: ModelAttributeTypes
+  size: ModelSizeInput
+}
+
+input ModelSubscriptionStringInput {
+  ne: String
+  eq: String
+  le: String
+  lt: String
+  ge: String
+  gt: String
+  contains: String
+  notContains: String
+  between: [String]
+  beginsWith: String
+  in: [String]
+  notIn: [String]
+}
+
+input ModelSubscriptionIntInput {
+  ne: Int
+  eq: Int
+  le: Int
+  lt: Int
+  ge: Int
+  gt: Int
+  between: [Int]
+  in: [Int]
+  notIn: [Int]
+}
+
+input ModelSubscriptionFloatInput {
+  ne: Float
+  eq: Float
+  le: Float
+  lt: Float
+  ge: Float
+  gt: Float
+  between: [Float]
+  in: [Float]
+  notIn: [Float]
+}
+
+input ModelSubscriptionBooleanInput {
+  ne: Boolean
+  eq: Boolean
+}
+
+input ModelSubscriptionIDInput {
+  ne: ID
+  eq: ID
+  le: ID
+  lt: ID
+  ge: ID
+  gt: ID
+  contains: ID
+  notContains: ID
+  between: [ID]
+  beginsWith: ID
+  in: [ID]
+  notIn: [ID]
+}
+
+enum ModelAttributeTypes {
+  binary
+  binarySet
+  bool
+  list
+  map
+  number
+  numberSet
+  string
+  stringSet
+  _null
+}
+
+input ModelSizeInput {
+  ne: Int
+  eq: Int
+  le: Int
+  lt: Int
+  ge: Int
+  gt: Int
+  between: [Int]
+}
+
+enum ModelSortDirection {
+  ASC
+  DESC
+}
+
+type ModelUserConnection @aws_iam @aws_cognito_user_pools {
+  items: [User]!
+  nextToken: String
+}
+
+input ModelUserRoleInput {
+  eq: UserRole
+  ne: UserRole
+}
+
+input ModelUserFilterInput {
+  email: ModelStringInput
+  name: ModelStringInput
+  role: ModelUserRoleInput
+  phone: ModelStringInput
+  id: ModelIDInput
+  createdAt: ModelStringInput
+  updatedAt: ModelStringInput
+  and: [ModelUserFilterInput]
+  or: [ModelUserFilterInput]
+  not: ModelUserFilterInput
+  owner: ModelStringInput
+}
+
+type Query {
+  getUser(id: ID!): User @aws_iam @aws_cognito_user_pools
+  listUsers(filter: ModelUserFilterInput, limit: Int, nextToken: String): ModelUserConnection @aws_iam @aws_cognito_user_pools
+  getDriverProfile(id: ID!): DriverProfile @aws_iam @aws_cognito_user_pools
+  listDriverProfiles(filter: ModelDriverProfileFilterInput, limit: Int, nextToken: String): ModelDriverProfileConnection @aws_iam @aws_cognito_user_pools
+  getRideRequest(id: ID!): RideRequest @aws_iam @aws_cognito_user_pools
+  listRideRequests(filter: ModelRideRequestFilterInput, limit: Int, nextToken: String): ModelRideRequestConnection @aws_iam @aws_cognito_user_pools
+  getRide(id: ID!): Ride @aws_iam @aws_cognito_user_pools
+  listRides(filter: ModelRideFilterInput, limit: Int, nextToken: String): ModelRideConnection @aws_iam @aws_cognito_user_pools
+  getDriverLocation(id: ID!): DriverLocation @aws_iam @aws_cognito_user_pools
+  listDriverLocations(filter: ModelDriverLocationFilterInput, limit: Int, nextToken: String): ModelDriverLocationConnection @aws_iam @aws_cognito_user_pools
+}
+
+input ModelUserConditionInput {
+  email: ModelStringInput
+  name: ModelStringInput
+  role: ModelUserRoleInput
+  phone: ModelStringInput
+  and: [ModelUserConditionInput]
+  or: [ModelUserConditionInput]
+  not: ModelUserConditionInput
+  createdAt: ModelStringInput
+  updatedAt: ModelStringInput
+  owner: ModelStringInput
+}
+
+input CreateUserInput {
+  email: String!
+  name: String!
+  role: UserRole!
+  phone: String
+  id: ID
+}
+
+input UpdateUserInput {
+  email: String
+  name: String
+  role: UserRole
+  phone: String
+  id: ID!
+}
+
+input DeleteUserInput {
+  id: ID!
+}
+
+type Mutation {
+  createUser(input: CreateUserInput!, condition: ModelUserConditionInput): User @aws_iam @aws_cognito_user_pools
+  updateUser(input: UpdateUserInput!, condition: ModelUserConditionInput): User @aws_iam @aws_cognito_user_pools
+  deleteUser(input: DeleteUserInput!, condition: ModelUserConditionInput): User @aws_iam @aws_cognito_user_pools
+  createDriverProfile(input: CreateDriverProfileInput!, condition: ModelDriverProfileConditionInput): DriverProfile @aws_iam @aws_cognito_user_pools
+  updateDriverProfile(input: UpdateDriverProfileInput!, condition: ModelDriverProfileConditionInput): DriverProfile @aws_iam @aws_cognito_user_pools
+  deleteDriverProfile(input: DeleteDriverProfileInput!, condition: ModelDriverProfileConditionInput): DriverProfile @aws_iam @aws_cognito_user_pools
+  createRideRequest(input: CreateRideRequestInput!, condition: ModelRideRequestConditionInput): RideRequest @aws_iam @aws_cognito_user_pools
+  updateRideRequest(input: UpdateRideRequestInput!, condition: ModelRideRequestConditionInput): RideRequest @aws_iam @aws_cognito_user_pools
+  deleteRideRequest(input: DeleteRideRequestInput!, condition: ModelRideRequestConditionInput): RideRequest @aws_iam @aws_cognito_user_pools
+  createRide(input: CreateRideInput!, condition: ModelRideConditionInput): Ride @aws_iam @aws_cognito_user_pools
+  updateRide(input: UpdateRideInput!, condition: ModelRideConditionInput): Ride @aws_iam @aws_cognito_user_pools
+  deleteRide(input: DeleteRideInput!, condition: ModelRideConditionInput): Ride @aws_iam @aws_cognito_user_pools
+  createDriverLocation(input: CreateDriverLocationInput!, condition: ModelDriverLocationConditionInput): DriverLocation @aws_iam @aws_cognito_user_pools
+  updateDriverLocation(input: UpdateDriverLocationInput!, condition: ModelDriverLocationConditionInput): DriverLocation @aws_iam @aws_cognito_user_pools
+  deleteDriverLocation(input: DeleteDriverLocationInput!, condition: ModelDriverLocationConditionInput): DriverLocation @aws_iam @aws_cognito_user_pools
+}
+
+input ModelSubscriptionUserFilterInput {
+  email: ModelSubscriptionStringInput
+  name: ModelSubscriptionStringInput
+  role: ModelSubscriptionStringInput
+  phone: ModelSubscriptionStringInput
+  id: ModelSubscriptionIDInput
+  createdAt: ModelSubscriptionStringInput
+  updatedAt: ModelSubscriptionStringInput
+  and: [ModelSubscriptionUserFilterInput]
+  or: [ModelSubscriptionUserFilterInput]
+  owner: ModelStringInput
+}
+
+type Subscription {
+  onCreateUser(filter: ModelSubscriptionUserFilterInput, owner: String): User @aws_subscribe(mutations: ["createUser"]) @aws_iam @aws_cognito_user_pools
+  onUpdateUser(filter: ModelSubscriptionUserFilterInput, owner: String): User @aws_subscribe(mutations: ["updateUser"]) @aws_iam @aws_cognito_user_pools
+  onDeleteUser(filter: ModelSubscriptionUserFilterInput, owner: String): User @aws_subscribe(mutations: ["deleteUser"]) @aws_iam @aws_cognito_user_pools
+  onCreateDriverProfile(filter: ModelSubscriptionDriverProfileFilterInput, owner: String): DriverProfile @aws_subscribe(mutations: ["createDriverProfile"]) @aws_iam @aws_cognito_user_pools
+  onUpdateDriverProfile(filter: ModelSubscriptionDriverProfileFilterInput, owner: String): DriverProfile @aws_subscribe(mutations: ["updateDriverProfile"]) @aws_iam @aws_cognito_user_pools
+  onDeleteDriverProfile(filter: ModelSubscriptionDriverProfileFilterInput, owner: String): DriverProfile @aws_subscribe(mutations: ["deleteDriverProfile"]) @aws_iam @aws_cognito_user_pools
+  onCreateRideRequest(filter: ModelSubscriptionRideRequestFilterInput, owner: String): RideRequest @aws_subscribe(mutations: ["createRideRequest"]) @aws_iam @aws_cognito_user_pools
+  onUpdateRideRequest(filter: ModelSubscriptionRideRequestFilterInput, owner: String): RideRequest @aws_subscribe(mutations: ["updateRideRequest"]) @aws_iam @aws_cognito_user_pools
+  onDeleteRideRequest(filter: ModelSubscriptionRideRequestFilterInput, owner: String): RideRequest @aws_subscribe(mutations: ["deleteRideRequest"]) @aws_iam @aws_cognito_user_pools
+  onCreateRide(filter: ModelSubscriptionRideFilterInput, riderId: String, driverId: String): Ride @aws_subscribe(mutations: ["createRide"]) @aws_iam @aws_cognito_user_pools
+  onUpdateRide(filter: ModelSubscriptionRideFilterInput, riderId: String, driverId: String): Ride @aws_subscribe(mutations: ["updateRide"]) @aws_iam @aws_cognito_user_pools
+  onDeleteRide(filter: ModelSubscriptionRideFilterInput, riderId: String, driverId: String): Ride @aws_subscribe(mutations: ["deleteRide"]) @aws_iam @aws_cognito_user_pools
+  onCreateDriverLocation(filter: ModelSubscriptionDriverLocationFilterInput, owner: String): DriverLocation @aws_subscribe(mutations: ["createDriverLocation"]) @aws_iam @aws_cognito_user_pools
+  onUpdateDriverLocation(filter: ModelSubscriptionDriverLocationFilterInput, owner: String): DriverLocation @aws_subscribe(mutations: ["updateDriverLocation"]) @aws_iam @aws_cognito_user_pools
+  onDeleteDriverLocation(filter: ModelSubscriptionDriverLocationFilterInput, owner: String): DriverLocation @aws_subscribe(mutations: ["deleteDriverLocation"]) @aws_iam @aws_cognito_user_pools
+}
+
+type ModelDriverProfileConnection @aws_iam @aws_cognito_user_pools {
+  items: [DriverProfile]!
+  nextToken: String
+}
+
+input ModelDriverProfileFilterInput {
+  userId: ModelStringInput
+  isOnline: ModelBooleanInput
+  vehicleMake: ModelStringInput
+  vehicleModel: ModelStringInput
+  vehiclePlate: ModelStringInput
+  rating: ModelFloatInput
+  totalRides: ModelIntInput
+  id: ModelIDInput
+  createdAt: ModelStringInput
+  updatedAt: ModelStringInput
+  and: [ModelDriverProfileFilterInput]
+  or: [ModelDriverProfileFilterInput]
+  not: ModelDriverProfileFilterInput
+  owner: ModelStringInput
+}
+
+input ModelDriverProfileConditionInput {
+  userId: ModelStringInput
+  isOnline: ModelBooleanInput
+  vehicleMake: ModelStringInput
+  vehicleModel: ModelStringInput
+  vehiclePlate: ModelStringInput
+  rating: ModelFloatInput
+  totalRides: ModelIntInput
+  and: [ModelDriverProfileConditionInput]
+  or: [ModelDriverProfileConditionInput]
+  not: ModelDriverProfileConditionInput
+  createdAt: ModelStringInput
+  updatedAt: ModelStringInput
+  owner: ModelStringInput
+}
+
+input CreateDriverProfileInput {
+  userId: String!
+  isOnline: Boolean!
+  vehicleMake: String!
+  vehicleModel: String!
+  vehiclePlate: String!
+  rating: Float
+  totalRides: Int
+  id: ID
+}
+
+input UpdateDriverProfileInput {
+  userId: String
+  isOnline: Boolean
+  vehicleMake: String
+  vehicleModel: String
+  vehiclePlate: String
+  rating: Float
+  totalRides: Int
+  id: ID!
+}
+
+input DeleteDriverProfileInput {
+  id: ID!
+}
+
+input ModelSubscriptionDriverProfileFilterInput {
+  userId: ModelSubscriptionStringInput
+  isOnline: ModelSubscriptionBooleanInput
+  vehicleMake: ModelSubscriptionStringInput
+  vehicleModel: ModelSubscriptionStringInput
+  vehiclePlate: ModelSubscriptionStringInput
+  rating: ModelSubscriptionFloatInput
+  totalRides: ModelSubscriptionIntInput
+  id: ModelSubscriptionIDInput
+  createdAt: ModelSubscriptionStringInput
+  updatedAt: ModelSubscriptionStringInput
+  and: [ModelSubscriptionDriverProfileFilterInput]
+  or: [ModelSubscriptionDriverProfileFilterInput]
+  owner: ModelStringInput
+}
+
+type ModelRideRequestConnection @aws_iam @aws_cognito_user_pools {
+  items: [RideRequest]!
+  nextToken: String
+}
+
+input ModelRequestStatusInput {
+  eq: RequestStatus
+  ne: RequestStatus
+}
+
+input ModelRideRequestFilterInput {
+  riderId: ModelStringInput
+  originLat: ModelFloatInput
+  originLng: ModelFloatInput
+  originAddress: ModelStringInput
+  destLat: ModelFloatInput
+  destLng: ModelFloatInput
+  destAddress: ModelStringInput
+  status: ModelRequestStatusInput
+  id: ModelIDInput
+  createdAt: ModelStringInput
+  updatedAt: ModelStringInput
+  and: [ModelRideRequestFilterInput]
+  or: [ModelRideRequestFilterInput]
+  not: ModelRideRequestFilterInput
+  owner: ModelStringInput
+}
+
+input ModelRideRequestConditionInput {
+  riderId: ModelStringInput
+  originLat: ModelFloatInput
+  originLng: ModelFloatInput
+  originAddress: ModelStringInput
+  destLat: ModelFloatInput
+  destLng: ModelFloatInput
+  destAddress: ModelStringInput
+  status: ModelRequestStatusInput
+  and: [ModelRideRequestConditionInput]
+  or: [ModelRideRequestConditionInput]
+  not: ModelRideRequestConditionInput
+  createdAt: ModelStringInput
+  updatedAt: ModelStringInput
+  owner: ModelStringInput
+}
+
+input CreateRideRequestInput {
+  riderId: String!
+  originLat: Float!
+  originLng: Float!
+  originAddress: String!
+  destLat: Float!
+  destLng: Float!
+  destAddress: String!
+  status: RequestStatus!
+  id: ID
+}
+
+input UpdateRideRequestInput {
+  riderId: String
+  originLat: Float
+  originLng: Float
+  originAddress: String
+  destLat: Float
+  destLng: Float
+  destAddress: String
+  status: RequestStatus
+  id: ID!
+}
+
+input DeleteRideRequestInput {
+  id: ID!
+}
+
+input ModelSubscriptionRideRequestFilterInput {
+  riderId: ModelSubscriptionStringInput
+  originLat: ModelSubscriptionFloatInput
+  originLng: ModelSubscriptionFloatInput
+  originAddress: ModelSubscriptionStringInput
+  destLat: ModelSubscriptionFloatInput
+  destLng: ModelSubscriptionFloatInput
+  destAddress: ModelSubscriptionStringInput
+  status: ModelSubscriptionStringInput
+  id: ModelSubscriptionIDInput
+  createdAt: ModelSubscriptionStringInput
+  updatedAt: ModelSubscriptionStringInput
+  and: [ModelSubscriptionRideRequestFilterInput]
+  or: [ModelSubscriptionRideRequestFilterInput]
+  owner: ModelStringInput
+}
+
+type ModelRideConnection @aws_iam @aws_cognito_user_pools {
+  items: [Ride]!
+  nextToken: String
+}
+
+input ModelRideStatusInput {
+  eq: RideStatus
+  ne: RideStatus
+}
+
+input ModelRideFilterInput {
+  rideRequestId: ModelStringInput
+  driverId: ModelStringInput
+  riderId: ModelStringInput
+  status: ModelRideStatusInput
+  driverETA: ModelIntInput
+  startedAt: ModelStringInput
+  completedAt: ModelStringInput
+  fareEstimate: ModelFloatInput
+  id: ModelIDInput
+  createdAt: ModelStringInput
+  updatedAt: ModelStringInput
+  and: [ModelRideFilterInput]
+  or: [ModelRideFilterInput]
+  not: ModelRideFilterInput
+}
+
+input ModelRideConditionInput {
+  rideRequestId: ModelStringInput
+  driverId: ModelStringInput
+  riderId: ModelStringInput
+  status: ModelRideStatusInput
+  driverETA: ModelIntInput
+  startedAt: ModelStringInput
+  completedAt: ModelStringInput
+  fareEstimate: ModelFloatInput
+  and: [ModelRideConditionInput]
+  or: [ModelRideConditionInput]
+  not: ModelRideConditionInput
+  createdAt: ModelStringInput
+  updatedAt: ModelStringInput
+}
+
+input CreateRideInput {
+  rideRequestId: String!
+  driverId: String!
+  riderId: String!
+  status: RideStatus!
+  driverETA: Int
+  startedAt: AWSDateTime
+  completedAt: AWSDateTime
+  fareEstimate: Float
+  id: ID
+}
+
+input UpdateRideInput {
+  rideRequestId: String
+  driverId: String
+  riderId: String
+  status: RideStatus
+  driverETA: Int
+  startedAt: AWSDateTime
+  completedAt: AWSDateTime
+  fareEstimate: Float
+  id: ID!
+}
+
+input DeleteRideInput {
+  id: ID!
+}
+
+input ModelSubscriptionRideFilterInput {
+  rideRequestId: ModelSubscriptionStringInput
+  status: ModelSubscriptionStringInput
+  driverETA: ModelSubscriptionIntInput
+  startedAt: ModelSubscriptionStringInput
+  completedAt: ModelSubscriptionStringInput
+  fareEstimate: ModelSubscriptionFloatInput
+  id: ModelSubscriptionIDInput
+  createdAt: ModelSubscriptionStringInput
+  updatedAt: ModelSubscriptionStringInput
+  and: [ModelSubscriptionRideFilterInput]
+  or: [ModelSubscriptionRideFilterInput]
+  riderId: ModelStringInput
+  driverId: ModelStringInput
+}
+
+type ModelDriverLocationConnection @aws_iam @aws_cognito_user_pools {
+  items: [DriverLocation]!
+  nextToken: String
+}
+
+input ModelDriverLocationFilterInput {
+  driverId: ModelStringInput
+  lat: ModelFloatInput
+  lng: ModelFloatInput
+  heading: ModelFloatInput
+  id: ModelIDInput
+  createdAt: ModelStringInput
+  updatedAt: ModelStringInput
+  and: [ModelDriverLocationFilterInput]
+  or: [ModelDriverLocationFilterInput]
+  not: ModelDriverLocationFilterInput
+  owner: ModelStringInput
+}
+
+input ModelDriverLocationConditionInput {
+  driverId: ModelStringInput
+  lat: ModelFloatInput
+  lng: ModelFloatInput
+  heading: ModelFloatInput
+  and: [ModelDriverLocationConditionInput]
+  or: [ModelDriverLocationConditionInput]
+  not: ModelDriverLocationConditionInput
+  createdAt: ModelStringInput
+  updatedAt: ModelStringInput
+  owner: ModelStringInput
+}
+
+input CreateDriverLocationInput {
+  driverId: String!
+  lat: Float!
+  lng: Float!
+  heading: Float
+  id: ID
+}
+
+input UpdateDriverLocationInput {
+  driverId: String
+  lat: Float
+  lng: Float
+  heading: Float
+  id: ID!
+}
+
+input DeleteDriverLocationInput {
+  id: ID!
+}
+
+input ModelSubscriptionDriverLocationFilterInput {
+  driverId: ModelSubscriptionStringInput
+  lat: ModelSubscriptionFloatInput
+  lng: ModelSubscriptionFloatInput
+  heading: ModelSubscriptionFloatInput
+  id: ModelSubscriptionIDInput
+  createdAt: ModelSubscriptionStringInput
+  updatedAt: ModelSubscriptionStringInput
+  and: [ModelSubscriptionDriverLocationFilterInput]
+  or: [ModelSubscriptionDriverLocationFilterInput]
+  owner: ModelStringInput
+}

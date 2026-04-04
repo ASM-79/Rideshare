@@ -1,0 +1,3842 @@
+{
+  "version": "48.0.0",
+  "artifacts": {
+    "amplify-rideshare-themagendrans-sandbox-69bfcf36c5.assets": {
+      "type": "cdk:asset-manifest",
+      "properties": {
+        "file": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5.assets.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+      }
+    },
+    "amplify-rideshare-themagendrans-sandbox-69bfcf36c5": {
+      "type": "aws:cloudformation:stack",
+      "environment": "aws://unknown-account/unknown-region",
+      "properties": {
+        "templateFile": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5.template.json",
+        "terminationProtection": false,
+        "tags": {
+          "amplify:deployment-type": "sandbox",
+          "created-by": "amplify"
+        },
+        "validateOnSynth": false,
+        "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-deploy-role-${AWS::AccountId}-${AWS::Region}",
+        "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-cfn-exec-role-${AWS::AccountId}-${AWS::Region}",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/4081786e27de86a7be21d2f23725dc4b5dd49cd440193c52808089ef7c8fc296.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
+        "additionalDependencies": [
+          "amplify-rideshare-themagendrans-sandbox-69bfcf36c5.assets"
+        ],
+        "lookupRole": {
+          "arn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-lookup-role-${AWS::AccountId}-${AWS::Region}",
+          "requiresBootstrapStackVersion": 8,
+          "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+        }
+      },
+      "dependencies": [
+        "amplify-rideshare-themagendrans-sandbox-69bfcf36c5.assets"
+      ],
+      "metadata": {
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5": [
+          {
+            "type": "aws:cdk:stack-tags",
+            "data": [
+              {
+                "Key": "amplify:deployment-type",
+                "Value": "sandbox"
+              },
+              {
+                "Key": "created-by",
+                "Value": "amplify"
+              }
+            ]
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/deploymentType": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "deploymentType"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/region": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "region"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyAuth/UserPool/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyAuthUserPool4BA7F805"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyAuth/UserPoolAppClient/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyAuthUserPoolAppClient2626C6F8"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyAuth/IdentityPool": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyAuthIdentityPool3FDE84CC"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyAuth/authenticatedUserRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyAuthauthenticatedUserRoleD8DA3689"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyAuth/unauthenticatedUserRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyAuthunauthenticatedUserRole2B524D9E"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyAuth/IdentityPoolRoleAttachment": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyAuthIdentityPoolRoleAttachment045F17C8"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyAuth/ridersGroupRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyAuthridersGroupRole10961A5F"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyAuth/ridersGroup": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyAuthridersGroup36D8C75D"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyAuth/driversGroupRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyAuthdriversGroupRole676AE3BD"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyAuth/driversGroup": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyAuthdriversGroup66B24855"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/CDKMetadata/Condition": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadataAvailable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthUserPool5B4F9343Ref": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthUserPool5B4F9343Ref"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthUserPoolAppClient357D494ARef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthUserPoolAppClient357D494ARef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth/amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/auth.NestedStack/auth.NestedStackResource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "auth179371D7"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/userPoolId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "userPoolId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/webClientId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "webClientId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/identityPoolId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "identityPoolId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/authRegion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "authRegion"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/allowUnauthenticatedIdentities": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "allowUnauthenticatedIdentities"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/signupAttributes": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "signupAttributes"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/usernameAttributes": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "usernameAttributes"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/verificationMechanisms": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "verificationMechanisms"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/passwordPolicyMinLength": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "passwordPolicyMinLength"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/passwordPolicyRequirements": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "passwordPolicyRequirements"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/mfaConfiguration": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "mfaConfiguration"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/mfaTypes": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "mfaTypes"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/passwordlessOptions": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "passwordlessOptions"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/socialProviders": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "socialProviders"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/oauthCognitoDomain": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "oauthCognitoDomain"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/oauthScope": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "oauthScope"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/oauthRedirectSignIn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "oauthRedirectSignIn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/oauthRedirectSignOut": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "oauthRedirectSignOut"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/oauthResponseType": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "oauthResponseType"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/oauthClientId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "oauthClientId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/groups": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "groups"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/GraphQLAPI/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataGraphQLAPI42A6FA33"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/GraphQLAPI/TransformerSchema": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataGraphQLAPITransformerSchemaFF50A789"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/GraphQLAPI/NONE_DS": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "NONE_DS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/GraphQLAPI/NONE_DS/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataGraphQLAPINONEDS684BF699"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "NONE_DS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager/AmplifyManagedTableIsCompleteRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AmplifyManagedTableIsCompleteRoleF825222C"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager/AmplifyManagedTableOnEventRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AmplifyManagedTableOnEventRoleB4E71DEA"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager/AmplifyManagedTableOnEventRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AmplifyManagedTableOnEventRoleDefaultPolicyF6DABCB6"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager/TableManagerCustomProvider/framework-onEvent/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "TableManagerCustomProviderframeworkonEvent1DFC2ECC"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager/TableManagerCustomProvider/framework-isComplete/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "TableManagerCustomProviderframeworkisComplete2E51021B"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager/AmplifyTableWaiterStateMachine/Role/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AmplifyTableWaiterStateMachineRole470BE899"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager/AmplifyTableWaiterStateMachine/Role/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AmplifyTableWaiterStateMachineRoleDefaultPolicy89F3836A"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager/AmplifyTableWaiterStateMachine/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AmplifyTableWaiterStateMachine060600BC"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager/CDKMetadata/Condition": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadataAvailable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager/amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableManagerCustomProviderframeworkonEvent7AF56DD7Arn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableManagerCustomProviderframeworkonEvent7AF56DD7Arn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyTableManager.NestedStack/AmplifyTableManager.NestedStackResource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResource86290833"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/DynamoDBModelTableReadIOPS": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBModelTableReadIOPS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/DynamoDBModelTableWriteIOPS": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBModelTableWriteIOPS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/DynamoDBBillingMode": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBBillingMode"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/DynamoDBEnablePointInTimeRecovery": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBEnablePointInTimeRecovery"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/DynamoDBEnableServerSideEncryption": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBEnableServerSideEncryption"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/HasEnvironmentParameter": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "HasEnvironmentParameter"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/ShouldUsePayPerRequestBilling": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ShouldUsePayPerRequestBilling"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/ShouldUsePointInTimeRecovery": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ShouldUsePointInTimeRecovery"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/UserTable": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "User"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/UserTable/Default/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "UserTable"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "User"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/CustomTableUserTable": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "User"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/GetAttUserTableStreamArn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetAttUserTableStreamArn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/GetAttUserTableName": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetAttUserTableName"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/UserIAMRole": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "UserIAMRole"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/UserIAMRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "UserIAMRole93CEE926"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "UserIAMRole"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/UserDataSource": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "UserTable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/UserDataSource/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "UserDataSource"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "UserTable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/QuerygetUserauth0Function/QuerygetUserauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerygetUserauth0FunctionQuerygetUserauth0FunctionAppSyncFunction9E6250B0"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerygetUserauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/QuerygetUserpostAuth0Function/QuerygetUserpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerygetUserpostAuth0FunctionQuerygetUserpostAuth0FunctionAppSyncFunction2792AC60"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerygetUserpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/QueryGetUserDataResolverFn/QueryGetUserDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QueryGetUserDataResolverFnQueryGetUserDataResolverFnAppSyncFunction36A3E4CF"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QueryGetUserDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/queryGetUserResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetUserResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Query.getUser"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/QuerylistUsersauth0Function/QuerylistUsersauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerylistUsersauth0FunctionQuerylistUsersauth0FunctionAppSyncFunctionA1FF61AB"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerylistUsersauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/QuerylistUserspostAuth0Function/QuerylistUserspostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerylistUserspostAuth0FunctionQuerylistUserspostAuth0FunctionAppSyncFunction37C5583D"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerylistUserspostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/QueryListUsersDataResolverFn/QueryListUsersDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QueryListUsersDataResolverFnQueryListUsersDataResolverFnAppSyncFunction83574EBA"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QueryListUsersDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/queryListUsersResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ListUserResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Query.listUsers"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/MutationcreateUserinit0Function/MutationcreateUserinit0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateUserinit0FunctionMutationcreateUserinit0FunctionAppSyncFunctionEDF87EC6"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateUserinit0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/MutationcreateUserauth0Function/MutationcreateUserauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateUserauth0FunctionMutationcreateUserauth0FunctionAppSyncFunction30556A6C"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateUserauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/MutationcreateUserpostAuth0Function/MutationcreateUserpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateUserpostAuth0FunctionMutationcreateUserpostAuth0FunctionAppSyncFunction176E20CB"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateUserpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/MutationCreateUserDataResolverFn/MutationCreateUserDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationCreateUserDataResolverFnMutationCreateUserDataResolverFnAppSyncFunction22E7974E"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationCreateUserDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/mutationCreateUserResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CreateUserResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.createUser"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/MutationupdateUserinit0Function/MutationupdateUserinit0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateUserinit0FunctionMutationupdateUserinit0FunctionAppSyncFunctionC2E8A924"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateUserinit0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/MutationupdateUserauth0Function/MutationupdateUserauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateUserauth0FunctionMutationupdateUserauth0FunctionAppSyncFunctionDF95DA65"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateUserauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/MutationupdateUserpostAuth0Function/MutationupdateUserpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateUserpostAuth0FunctionMutationupdateUserpostAuth0FunctionAppSyncFunctionD4B80000"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateUserpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/MutationUpdateUserDataResolverFn/MutationUpdateUserDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationUpdateUserDataResolverFnMutationUpdateUserDataResolverFnAppSyncFunction6ADF3910"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationUpdateUserDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/mutationUpdateUserResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "UpdateUserResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.updateUser"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/MutationdeleteUserauth0Function/MutationdeleteUserauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationdeleteUserauth0FunctionMutationdeleteUserauth0FunctionAppSyncFunction9B900ACD"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationdeleteUserauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/MutationdeleteUserpostAuth0Function/MutationdeleteUserpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationdeleteUserpostAuth0FunctionMutationdeleteUserpostAuth0FunctionAppSyncFunction9B804910"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationdeleteUserpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/MutationDeleteUserDataResolverFn/MutationDeleteUserDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationDeleteUserDataResolverFnMutationDeleteUserDataResolverFnAppSyncFunction0B4F366A"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationDeleteUserDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/mutationDeleteUserResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DeleteUserResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.deleteUser"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/SubscriptiononCreateUserauth0Function/SubscriptiononCreateUserauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateUserauth0FunctionSubscriptiononCreateUserauth0FunctionAppSyncFunctionE9B4721A"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononCreateUserauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/SubscriptiononCreateUserpostAuth0Function/SubscriptiononCreateUserpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateUserpostAuth0FunctionSubscriptiononCreateUserpostAuth0FunctionAppSyncFunction62AE12DA"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononCreateUserpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/SubscriptionOnCreateUserDataResolverFn/SubscriptionOnCreateUserDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnCreateUserDataResolverFnSubscriptionOnCreateUserDataResolverFnAppSyncFunction23B2F1B9"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnCreateUserDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/subscriptionOnCreateUserResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateUserResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onCreateUser"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/SubscriptiononUpdateUserauth0Function/SubscriptiononUpdateUserauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateUserauth0FunctionSubscriptiononUpdateUserauth0FunctionAppSyncFunction78530C9F"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononUpdateUserauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/SubscriptiononUpdateUserpostAuth0Function/SubscriptiononUpdateUserpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateUserpostAuth0FunctionSubscriptiononUpdateUserpostAuth0FunctionAppSyncFunctionF3EF85D1"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononUpdateUserpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/SubscriptionOnUpdateUserDataResolverFn/SubscriptionOnUpdateUserDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnUpdateUserDataResolverFnSubscriptionOnUpdateUserDataResolverFnAppSyncFunction93FA5DF6"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnUpdateUserDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/subscriptionOnUpdateUserResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateUserResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onUpdateUser"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/SubscriptiononDeleteUserauth0Function/SubscriptiononDeleteUserauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteUserauth0FunctionSubscriptiononDeleteUserauth0FunctionAppSyncFunction0C5B7186"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononDeleteUserauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/SubscriptiononDeleteUserpostAuth0Function/SubscriptiononDeleteUserpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteUserpostAuth0FunctionSubscriptiononDeleteUserpostAuth0FunctionAppSyncFunction24A5E815"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononDeleteUserpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/SubscriptionOnDeleteUserDataResolverFn/SubscriptionOnDeleteUserDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnDeleteUserDataResolverFnSubscriptionOnDeleteUserDataResolverFnAppSyncFunction2BEB0972"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnDeleteUserDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/subscriptionOnDeleteUserResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteUserResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onDeleteUser"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/UserOwnerDataResolverFn/UserOwnerDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "UserOwnerDataResolverFnUserOwnerDataResolverFnAppSyncFunction78EE3B72"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "UserOwnerDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/userOwnerResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "UserownerResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "User.owner"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/CDKMetadata/Condition": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadataAvailable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResourceB6B82BE1Outputs.amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableManagerCustomProviderframeworkonEvent7AF56DD7Arn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResourceB6B82BE1Outputsamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableCEF853C6"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/User.NestedStack/User.NestedStackResource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataUserNestedStackUserNestedStackResource9488907F"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/DynamoDBModelTableReadIOPS": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBModelTableReadIOPS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/DynamoDBModelTableWriteIOPS": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBModelTableWriteIOPS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/DynamoDBBillingMode": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBBillingMode"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/DynamoDBEnablePointInTimeRecovery": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBEnablePointInTimeRecovery"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/DynamoDBEnableServerSideEncryption": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBEnableServerSideEncryption"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/HasEnvironmentParameter": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "HasEnvironmentParameter"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/ShouldUsePayPerRequestBilling": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ShouldUsePayPerRequestBilling"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/ShouldUsePointInTimeRecovery": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ShouldUsePointInTimeRecovery"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/DriverProfileTable": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverProfile"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/DriverProfileTable/Default/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DriverProfileTable"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverProfile"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/CustomTableDriverProfileTable": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverProfile"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/GetAttDriverProfileTableStreamArn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetAttDriverProfileTableStreamArn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/GetAttDriverProfileTableName": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetAttDriverProfileTableName"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/DriverProfileIAMRole": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverProfileIAMRole"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/DriverProfileIAMRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DriverProfileIAMRole35A595EE"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverProfileIAMRole"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/DriverProfileDataSource": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverProfileTable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/DriverProfileDataSource/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DriverProfileDataSource"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverProfileTable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/QuerygetDriverProfileauth0Function/QuerygetDriverProfileauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerygetDriverProfileauth0FunctionQuerygetDriverProfileauth0FunctionAppSyncFunction5EA55584"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerygetDriverProfileauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/QuerygetDriverProfilepostAuth0Function/QuerygetDriverProfilepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerygetDriverProfilepostAuth0FunctionQuerygetDriverProfilepostAuth0FunctionAppSyncFunction8163F991"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerygetDriverProfilepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/QueryGetDriverProfileDataResolverFn/QueryGetDriverProfileDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QueryGetDriverProfileDataResolverFnQueryGetDriverProfileDataResolverFnAppSyncFunctionA9B88A96"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QueryGetDriverProfileDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/queryGetDriverProfileResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetDriverProfileResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Query.getDriverProfile"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/QuerylistDriverProfilesauth0Function/QuerylistDriverProfilesauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerylistDriverProfilesauth0FunctionQuerylistDriverProfilesauth0FunctionAppSyncFunction1EFC7CDD"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerylistDriverProfilesauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/QuerylistDriverProfilespostAuth0Function/QuerylistDriverProfilespostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerylistDriverProfilespostAuth0FunctionQuerylistDriverProfilespostAuth0FunctionAppSyncFunctionCDEBB815"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerylistDriverProfilespostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/QueryListDriverProfilesDataResolverFn/QueryListDriverProfilesDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QueryListDriverProfilesDataResolverFnQueryListDriverProfilesDataResolverFnAppSyncFunctionE9A5E6F8"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QueryListDriverProfilesDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/queryListDriverProfilesResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ListDriverProfileResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Query.listDriverProfiles"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/MutationcreateDriverProfileinit0Function/MutationcreateDriverProfileinit0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateDriverProfileinit0FunctionMutationcreateDriverProfileinit0FunctionAppSyncFunction81402ED4"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateDriverProfileinit0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/MutationcreateDriverProfileauth0Function/MutationcreateDriverProfileauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateDriverProfileauth0FunctionMutationcreateDriverProfileauth0FunctionAppSyncFunction0A120F3D"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateDriverProfileauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/MutationcreateDriverProfilepostAuth0Function/MutationcreateDriverProfilepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateDriverProfilepostAuth0FunctionMutationcreateDriverProfilepostAuth0FunctionAppSyncFunction3706DD62"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateDriverProfilepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/MutationCreateDriverProfileDataResolverFn/MutationCreateDriverProfileDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationCreateDriverProfileDataResolverFnMutationCreateDriverProfileDataResolverFnAppSyncFunction8E1EC1E9"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationCreateDriverProfileDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/mutationCreateDriverProfileResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CreateDriverProfileResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.createDriverProfile"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/MutationupdateDriverProfileinit0Function/MutationupdateDriverProfileinit0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateDriverProfileinit0FunctionMutationupdateDriverProfileinit0FunctionAppSyncFunctionD18689A7"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateDriverProfileinit0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/MutationupdateDriverProfileauth0Function/MutationupdateDriverProfileauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateDriverProfileauth0FunctionMutationupdateDriverProfileauth0FunctionAppSyncFunction628920B8"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateDriverProfileauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/MutationupdateDriverProfilepostAuth0Function/MutationupdateDriverProfilepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateDriverProfilepostAuth0FunctionMutationupdateDriverProfilepostAuth0FunctionAppSyncFunction7FD50F5B"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateDriverProfilepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/MutationUpdateDriverProfileDataResolverFn/MutationUpdateDriverProfileDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationUpdateDriverProfileDataResolverFnMutationUpdateDriverProfileDataResolverFnAppSyncFunction6E463D47"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationUpdateDriverProfileDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/mutationUpdateDriverProfileResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "UpdateDriverProfileResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.updateDriverProfile"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/MutationdeleteDriverProfileauth0Function/MutationdeleteDriverProfileauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationdeleteDriverProfileauth0FunctionMutationdeleteDriverProfileauth0FunctionAppSyncFunctionDBF07218"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationdeleteDriverProfileauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/MutationdeleteDriverProfilepostAuth0Function/MutationdeleteDriverProfilepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationdeleteDriverProfilepostAuth0FunctionMutationdeleteDriverProfilepostAuth0FunctionAppSyncFunctionCF7B553D"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationdeleteDriverProfilepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/MutationDeleteDriverProfileDataResolverFn/MutationDeleteDriverProfileDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationDeleteDriverProfileDataResolverFnMutationDeleteDriverProfileDataResolverFnAppSyncFunction07338F1C"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationDeleteDriverProfileDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/mutationDeleteDriverProfileResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DeleteDriverProfileResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.deleteDriverProfile"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/SubscriptiononCreateDriverProfileauth0Function/SubscriptiononCreateDriverProfileauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateDriverProfileauth0FunctionSubscriptiononCreateDriverProfileauth0FunctionAppSyncFunction9007A0A4"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononCreateDriverProfileauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/SubscriptiononCreateDriverProfilepostAuth0Function/SubscriptiononCreateDriverProfilepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateDriverProfilepostAuth0FunctionSubscriptiononCreateDriverProfilepostAuth0FunctionAppSyncFunctionC5E17F22"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononCreateDriverProfilepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/SubscriptionOnCreateDriverProfileDataResolverFn/SubscriptionOnCreateDriverProfileDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnCreateDriverProfileDataResolverFnSubscriptionOnCreateDriverProfileDataResolverFnAppSyncFunction93A7D17D"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnCreateDriverProfileDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/subscriptionOnCreateDriverProfileResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateDriverProfileResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onCreateDriverProfile"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/SubscriptiononUpdateDriverProfileauth0Function/SubscriptiononUpdateDriverProfileauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateDriverProfileauth0FunctionSubscriptiononUpdateDriverProfileauth0FunctionAppSyncFunctionDC16B293"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononUpdateDriverProfileauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/SubscriptiononUpdateDriverProfilepostAuth0Function/SubscriptiononUpdateDriverProfilepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateDriverProfilepostAuth0FunctionSubscriptiononUpdateDriverProfilepostAuth0FunctionAppSyncFunctionEEE8A97F"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononUpdateDriverProfilepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/SubscriptionOnUpdateDriverProfileDataResolverFn/SubscriptionOnUpdateDriverProfileDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnUpdateDriverProfileDataResolverFnSubscriptionOnUpdateDriverProfileDataResolverFnAppSyncFunction77C91902"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnUpdateDriverProfileDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/subscriptionOnUpdateDriverProfileResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateDriverProfileResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onUpdateDriverProfile"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/SubscriptiononDeleteDriverProfileauth0Function/SubscriptiononDeleteDriverProfileauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteDriverProfileauth0FunctionSubscriptiononDeleteDriverProfileauth0FunctionAppSyncFunctionE265E641"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononDeleteDriverProfileauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/SubscriptiononDeleteDriverProfilepostAuth0Function/SubscriptiononDeleteDriverProfilepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteDriverProfilepostAuth0FunctionSubscriptiononDeleteDriverProfilepostAuth0FunctionAppSyncFunction50C2500D"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononDeleteDriverProfilepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/SubscriptionOnDeleteDriverProfileDataResolverFn/SubscriptionOnDeleteDriverProfileDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnDeleteDriverProfileDataResolverFnSubscriptionOnDeleteDriverProfileDataResolverFnAppSyncFunction007ECAC6"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnDeleteDriverProfileDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/subscriptionOnDeleteDriverProfileResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteDriverProfileResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onDeleteDriverProfile"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/DriverProfileOwnerDataResolverFn/DriverProfileOwnerDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DriverProfileOwnerDataResolverFnDriverProfileOwnerDataResolverFnAppSyncFunction78B3722B"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverProfileOwnerDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/driverProfileOwnerResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DriverProfileownerResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverProfile.owner"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/CDKMetadata/Condition": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadataAvailable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResourceB6B82BE1Outputs.amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableManagerCustomProviderframeworkonEvent7AF56DD7Arn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResourceB6B82BE1Outputsamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableCEF853C6"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverProfile.NestedStack/DriverProfile.NestedStackResource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataDriverProfileNestedStackDriverProfileNestedStackResource0E199E5B"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/DynamoDBModelTableReadIOPS": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBModelTableReadIOPS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/DynamoDBModelTableWriteIOPS": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBModelTableWriteIOPS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/DynamoDBBillingMode": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBBillingMode"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/DynamoDBEnablePointInTimeRecovery": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBEnablePointInTimeRecovery"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/DynamoDBEnableServerSideEncryption": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBEnableServerSideEncryption"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/HasEnvironmentParameter": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "HasEnvironmentParameter"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/ShouldUsePayPerRequestBilling": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ShouldUsePayPerRequestBilling"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/ShouldUsePointInTimeRecovery": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ShouldUsePointInTimeRecovery"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/RideRequestTable": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideRequest"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/RideRequestTable/Default/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "RideRequestTable"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideRequest"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/CustomTableRideRequestTable": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideRequest"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/GetAttRideRequestTableStreamArn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetAttRideRequestTableStreamArn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/GetAttRideRequestTableName": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetAttRideRequestTableName"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/RideRequestIAMRole": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideRequestIAMRole"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/RideRequestIAMRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "RideRequestIAMRole6352BD70"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideRequestIAMRole"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/RideRequestDataSource": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideRequestTable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/RideRequestDataSource/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "RideRequestDataSource"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideRequestTable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/QuerygetRideRequestauth0Function/QuerygetRideRequestauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerygetRideRequestauth0FunctionQuerygetRideRequestauth0FunctionAppSyncFunction5D560E83"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerygetRideRequestauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/QuerygetRideRequestpostAuth0Function/QuerygetRideRequestpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerygetRideRequestpostAuth0FunctionQuerygetRideRequestpostAuth0FunctionAppSyncFunctionA8E5C3A3"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerygetRideRequestpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/QueryGetRideRequestDataResolverFn/QueryGetRideRequestDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QueryGetRideRequestDataResolverFnQueryGetRideRequestDataResolverFnAppSyncFunction440312EB"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QueryGetRideRequestDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/queryGetRideRequestResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetRideRequestResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Query.getRideRequest"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/QuerylistRideRequestsauth0Function/QuerylistRideRequestsauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerylistRideRequestsauth0FunctionQuerylistRideRequestsauth0FunctionAppSyncFunctionE179885E"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerylistRideRequestsauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/QuerylistRideRequestspostAuth0Function/QuerylistRideRequestspostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerylistRideRequestspostAuth0FunctionQuerylistRideRequestspostAuth0FunctionAppSyncFunctionA38AE2B5"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerylistRideRequestspostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/QueryListRideRequestsDataResolverFn/QueryListRideRequestsDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QueryListRideRequestsDataResolverFnQueryListRideRequestsDataResolverFnAppSyncFunction58DE1D69"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QueryListRideRequestsDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/queryListRideRequestsResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ListRideRequestResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Query.listRideRequests"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/MutationcreateRideRequestinit0Function/MutationcreateRideRequestinit0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateRideRequestinit0FunctionMutationcreateRideRequestinit0FunctionAppSyncFunction4126888F"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateRideRequestinit0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/MutationcreateRideRequestauth0Function/MutationcreateRideRequestauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateRideRequestauth0FunctionMutationcreateRideRequestauth0FunctionAppSyncFunction7BB7A8B5"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateRideRequestauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/MutationcreateRideRequestpostAuth0Function/MutationcreateRideRequestpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateRideRequestpostAuth0FunctionMutationcreateRideRequestpostAuth0FunctionAppSyncFunctionCB05218E"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateRideRequestpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/MutationCreateRideRequestDataResolverFn/MutationCreateRideRequestDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationCreateRideRequestDataResolverFnMutationCreateRideRequestDataResolverFnAppSyncFunction04C68A8E"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationCreateRideRequestDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/mutationCreateRideRequestResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CreateRideRequestResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.createRideRequest"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/MutationupdateRideRequestinit0Function/MutationupdateRideRequestinit0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateRideRequestinit0FunctionMutationupdateRideRequestinit0FunctionAppSyncFunctionC0F14CB2"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateRideRequestinit0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/MutationupdateRideRequestauth0Function/MutationupdateRideRequestauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateRideRequestauth0FunctionMutationupdateRideRequestauth0FunctionAppSyncFunction7EC09AB6"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateRideRequestauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/MutationupdateRideRequestpostAuth0Function/MutationupdateRideRequestpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateRideRequestpostAuth0FunctionMutationupdateRideRequestpostAuth0FunctionAppSyncFunctionD28035F2"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateRideRequestpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/MutationUpdateRideRequestDataResolverFn/MutationUpdateRideRequestDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationUpdateRideRequestDataResolverFnMutationUpdateRideRequestDataResolverFnAppSyncFunctionBDA55899"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationUpdateRideRequestDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/mutationUpdateRideRequestResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "UpdateRideRequestResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.updateRideRequest"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/MutationdeleteRideRequestauth0Function/MutationdeleteRideRequestauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationdeleteRideRequestauth0FunctionMutationdeleteRideRequestauth0FunctionAppSyncFunctionEBEE0BEC"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationdeleteRideRequestauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/MutationdeleteRideRequestpostAuth0Function/MutationdeleteRideRequestpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationdeleteRideRequestpostAuth0FunctionMutationdeleteRideRequestpostAuth0FunctionAppSyncFunctionC50CA7F3"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationdeleteRideRequestpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/MutationDeleteRideRequestDataResolverFn/MutationDeleteRideRequestDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationDeleteRideRequestDataResolverFnMutationDeleteRideRequestDataResolverFnAppSyncFunctionB710A194"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationDeleteRideRequestDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/mutationDeleteRideRequestResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DeleteRideRequestResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.deleteRideRequest"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/SubscriptiononCreateRideRequestauth0Function/SubscriptiononCreateRideRequestauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateRideRequestauth0FunctionSubscriptiononCreateRideRequestauth0FunctionAppSyncFunctionB2C59C88"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononCreateRideRequestauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/SubscriptiononCreateRideRequestpostAuth0Function/SubscriptiononCreateRideRequestpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateRideRequestpostAuth0FunctionSubscriptiononCreateRideRequestpostAuth0FunctionAppSyncFunction9A64ED69"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononCreateRideRequestpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/SubscriptionOnCreateRideRequestDataResolverFn/SubscriptionOnCreateRideRequestDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnCreateRideRequestDataResolverFnSubscriptionOnCreateRideRequestDataResolverFnAppSyncFunction52507F74"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnCreateRideRequestDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/subscriptionOnCreateRideRequestResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateRideRequestResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onCreateRideRequest"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/SubscriptiononUpdateRideRequestauth0Function/SubscriptiononUpdateRideRequestauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateRideRequestauth0FunctionSubscriptiononUpdateRideRequestauth0FunctionAppSyncFunction10D97290"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononUpdateRideRequestauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/SubscriptiononUpdateRideRequestpostAuth0Function/SubscriptiononUpdateRideRequestpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateRideRequestpostAuth0FunctionSubscriptiononUpdateRideRequestpostAuth0FunctionAppSyncFunction4252E15E"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononUpdateRideRequestpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/SubscriptionOnUpdateRideRequestDataResolverFn/SubscriptionOnUpdateRideRequestDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnUpdateRideRequestDataResolverFnSubscriptionOnUpdateRideRequestDataResolverFnAppSyncFunctionEBE18035"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnUpdateRideRequestDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/subscriptionOnUpdateRideRequestResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateRideRequestResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onUpdateRideRequest"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/SubscriptiononDeleteRideRequestauth0Function/SubscriptiononDeleteRideRequestauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteRideRequestauth0FunctionSubscriptiononDeleteRideRequestauth0FunctionAppSyncFunction040DACEC"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononDeleteRideRequestauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/SubscriptiononDeleteRideRequestpostAuth0Function/SubscriptiononDeleteRideRequestpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteRideRequestpostAuth0FunctionSubscriptiononDeleteRideRequestpostAuth0FunctionAppSyncFunctionDA547021"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononDeleteRideRequestpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/SubscriptionOnDeleteRideRequestDataResolverFn/SubscriptionOnDeleteRideRequestDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnDeleteRideRequestDataResolverFnSubscriptionOnDeleteRideRequestDataResolverFnAppSyncFunction5AD3FAFE"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnDeleteRideRequestDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/subscriptionOnDeleteRideRequestResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteRideRequestResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onDeleteRideRequest"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/RideRequestOwnerDataResolverFn/RideRequestOwnerDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "RideRequestOwnerDataResolverFnRideRequestOwnerDataResolverFnAppSyncFunctionBDF441B8"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideRequestOwnerDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/rideRequestOwnerResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "RideRequestownerResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideRequest.owner"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/CDKMetadata/Condition": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadataAvailable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResourceB6B82BE1Outputs.amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableManagerCustomProviderframeworkonEvent7AF56DD7Arn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResourceB6B82BE1Outputsamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableCEF853C6"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/RideRequest.NestedStack/RideRequest.NestedStackResource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataRideRequestNestedStackRideRequestNestedStackResourceE3FA93A9"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/DynamoDBModelTableReadIOPS": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBModelTableReadIOPS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/DynamoDBModelTableWriteIOPS": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBModelTableWriteIOPS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/DynamoDBBillingMode": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBBillingMode"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/DynamoDBEnablePointInTimeRecovery": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBEnablePointInTimeRecovery"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/DynamoDBEnableServerSideEncryption": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBEnableServerSideEncryption"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/HasEnvironmentParameter": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "HasEnvironmentParameter"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/ShouldUsePayPerRequestBilling": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ShouldUsePayPerRequestBilling"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/ShouldUsePointInTimeRecovery": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ShouldUsePointInTimeRecovery"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/RideTable": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Ride"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/RideTable/Default/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "RideTable"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Ride"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/CustomTableRideTable": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Ride"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/GetAttRideTableStreamArn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetAttRideTableStreamArn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/GetAttRideTableName": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetAttRideTableName"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/RideIAMRole": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideIAMRole"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/RideIAMRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "RideIAMRoleC0FCA821"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideIAMRole"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/RideDataSource": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideTable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/RideDataSource/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "RideDataSource"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideTable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/QuerygetRideauth0Function/QuerygetRideauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerygetRideauth0FunctionQuerygetRideauth0FunctionAppSyncFunction5849B7E2"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerygetRideauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/QuerygetRidepostAuth0Function/QuerygetRidepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerygetRidepostAuth0FunctionQuerygetRidepostAuth0FunctionAppSyncFunctionBFA3741E"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerygetRidepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/QueryGetRideDataResolverFn/QueryGetRideDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QueryGetRideDataResolverFnQueryGetRideDataResolverFnAppSyncFunction042A860A"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QueryGetRideDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/queryGetRideResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetRideResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Query.getRide"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/QuerylistRidesauth0Function/QuerylistRidesauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerylistRidesauth0FunctionQuerylistRidesauth0FunctionAppSyncFunction0DE6CDFB"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerylistRidesauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/QuerylistRidespostAuth0Function/QuerylistRidespostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerylistRidespostAuth0FunctionQuerylistRidespostAuth0FunctionAppSyncFunction99294A8E"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerylistRidespostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/QueryListRidesDataResolverFn/QueryListRidesDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QueryListRidesDataResolverFnQueryListRidesDataResolverFnAppSyncFunction1E16D963"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QueryListRidesDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/queryListRidesResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ListRideResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Query.listRides"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/MutationcreateRideinit0Function/MutationcreateRideinit0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateRideinit0FunctionMutationcreateRideinit0FunctionAppSyncFunction9DCB32A5"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateRideinit0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/MutationcreateRideauth0Function/MutationcreateRideauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateRideauth0FunctionMutationcreateRideauth0FunctionAppSyncFunctionF77B7E99"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateRideauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/MutationcreateRidepostAuth0Function/MutationcreateRidepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateRidepostAuth0FunctionMutationcreateRidepostAuth0FunctionAppSyncFunction1EC15ED7"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateRidepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/MutationCreateRideDataResolverFn/MutationCreateRideDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationCreateRideDataResolverFnMutationCreateRideDataResolverFnAppSyncFunctionD49DB6CB"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationCreateRideDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/mutationCreateRideResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CreateRideResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.createRide"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/MutationupdateRideinit0Function/MutationupdateRideinit0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateRideinit0FunctionMutationupdateRideinit0FunctionAppSyncFunction45042165"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateRideinit0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/MutationupdateRideauth0Function/MutationupdateRideauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateRideauth0FunctionMutationupdateRideauth0FunctionAppSyncFunction2B119044"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateRideauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/MutationupdateRidepostAuth0Function/MutationupdateRidepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateRidepostAuth0FunctionMutationupdateRidepostAuth0FunctionAppSyncFunction1BA9679D"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateRidepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/MutationUpdateRideDataResolverFn/MutationUpdateRideDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationUpdateRideDataResolverFnMutationUpdateRideDataResolverFnAppSyncFunctionAA6449B0"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationUpdateRideDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/mutationUpdateRideResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "UpdateRideResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.updateRide"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/MutationdeleteRideauth0Function/MutationdeleteRideauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationdeleteRideauth0FunctionMutationdeleteRideauth0FunctionAppSyncFunction74F17B2B"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationdeleteRideauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/MutationdeleteRidepostAuth0Function/MutationdeleteRidepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationdeleteRidepostAuth0FunctionMutationdeleteRidepostAuth0FunctionAppSyncFunction495EAACD"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationdeleteRidepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/MutationDeleteRideDataResolverFn/MutationDeleteRideDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationDeleteRideDataResolverFnMutationDeleteRideDataResolverFnAppSyncFunction01E506F2"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationDeleteRideDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/mutationDeleteRideResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DeleteRideResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.deleteRide"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/SubscriptiononCreateRideauth0Function/SubscriptiononCreateRideauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateRideauth0FunctionSubscriptiononCreateRideauth0FunctionAppSyncFunctionEBCAD7C5"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononCreateRideauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/SubscriptiononCreateRidepostAuth0Function/SubscriptiononCreateRidepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateRidepostAuth0FunctionSubscriptiononCreateRidepostAuth0FunctionAppSyncFunction0ECEFB40"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononCreateRidepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/SubscriptionOnCreateRideDataResolverFn/SubscriptionOnCreateRideDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnCreateRideDataResolverFnSubscriptionOnCreateRideDataResolverFnAppSyncFunctionAA72E59D"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnCreateRideDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/subscriptionOnCreateRideResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateRideResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onCreateRide"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/SubscriptiononUpdateRideauth0Function/SubscriptiononUpdateRideauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateRideauth0FunctionSubscriptiononUpdateRideauth0FunctionAppSyncFunction85B24D4E"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononUpdateRideauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/SubscriptiononUpdateRidepostAuth0Function/SubscriptiononUpdateRidepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateRidepostAuth0FunctionSubscriptiononUpdateRidepostAuth0FunctionAppSyncFunction64A81D9C"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononUpdateRidepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/SubscriptionOnUpdateRideDataResolverFn/SubscriptionOnUpdateRideDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnUpdateRideDataResolverFnSubscriptionOnUpdateRideDataResolverFnAppSyncFunction8E8A9467"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnUpdateRideDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/subscriptionOnUpdateRideResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateRideResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onUpdateRide"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/SubscriptiononDeleteRideauth0Function/SubscriptiononDeleteRideauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteRideauth0FunctionSubscriptiononDeleteRideauth0FunctionAppSyncFunction7258E278"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononDeleteRideauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/SubscriptiononDeleteRidepostAuth0Function/SubscriptiononDeleteRidepostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteRidepostAuth0FunctionSubscriptiononDeleteRidepostAuth0FunctionAppSyncFunction1E001B1C"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononDeleteRidepostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/SubscriptionOnDeleteRideDataResolverFn/SubscriptionOnDeleteRideDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnDeleteRideDataResolverFnSubscriptionOnDeleteRideDataResolverFnAppSyncFunction260A6D4F"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnDeleteRideDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/subscriptionOnDeleteRideResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteRideResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onDeleteRide"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/RideRiderIdDataResolverFn/RideRiderIdDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "RideRiderIdDataResolverFnRideRiderIdDataResolverFnAppSyncFunctionF9F39D00"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideRiderIdDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/rideRiderIdResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "RideriderIdResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Ride.riderId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/RideDriverIdDataResolverFn/RideDriverIdDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "RideDriverIdDataResolverFnRideDriverIdDataResolverFnAppSyncFunction685A1989"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "RideDriverIdDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/rideDriverIdResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "RidedriverIdResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Ride.driverId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/CDKMetadata/Condition": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadataAvailable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResourceB6B82BE1Outputs.amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableManagerCustomProviderframeworkonEvent7AF56DD7Arn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResourceB6B82BE1Outputsamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableCEF853C6"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/Ride.NestedStack/Ride.NestedStackResource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataRideNestedStackRideNestedStackResource5EA38C65"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DynamoDBModelTableReadIOPS": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBModelTableReadIOPS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DynamoDBModelTableWriteIOPS": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBModelTableWriteIOPS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DynamoDBBillingMode": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBBillingMode"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DynamoDBEnablePointInTimeRecovery": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBEnablePointInTimeRecovery"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DynamoDBEnableServerSideEncryption": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBEnableServerSideEncryption"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/HasEnvironmentParameter": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "HasEnvironmentParameter"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/ShouldUsePayPerRequestBilling": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ShouldUsePayPerRequestBilling"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/ShouldUsePointInTimeRecovery": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ShouldUsePointInTimeRecovery"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DriverLocationTable": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverLocation"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DriverLocationTable/Default/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DriverLocationTable"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverLocation"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/CustomTableDriverLocationTable": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverLocation"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/GetAttDriverLocationTableStreamArn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetAttDriverLocationTableStreamArn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/GetAttDriverLocationTableName": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetAttDriverLocationTableName"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DriverLocationIAMRole": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverLocationIAMRole"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DriverLocationIAMRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DriverLocationIAMRole12F6BA6B"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverLocationIAMRole"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DriverLocationDataSource": [
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverLocationTable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DriverLocationDataSource/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DriverLocationDataSource"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverLocationTable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/QuerygetDriverLocationauth0Function/QuerygetDriverLocationauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerygetDriverLocationauth0FunctionQuerygetDriverLocationauth0FunctionAppSyncFunction4200FC21"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerygetDriverLocationauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/QuerygetDriverLocationpostAuth0Function/QuerygetDriverLocationpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerygetDriverLocationpostAuth0FunctionQuerygetDriverLocationpostAuth0FunctionAppSyncFunction8A816346"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerygetDriverLocationpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/QueryGetDriverLocationDataResolverFn/QueryGetDriverLocationDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QueryGetDriverLocationDataResolverFnQueryGetDriverLocationDataResolverFnAppSyncFunction03EEF174"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QueryGetDriverLocationDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/queryGetDriverLocationResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GetDriverLocationResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Query.getDriverLocation"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/QuerylistDriverLocationsauth0Function/QuerylistDriverLocationsauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerylistDriverLocationsauth0FunctionQuerylistDriverLocationsauth0FunctionAppSyncFunctionAB386006"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerylistDriverLocationsauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/QuerylistDriverLocationspostAuth0Function/QuerylistDriverLocationspostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QuerylistDriverLocationspostAuth0FunctionQuerylistDriverLocationspostAuth0FunctionAppSyncFunctionEA433DAC"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QuerylistDriverLocationspostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/QueryListDriverLocationsDataResolverFn/QueryListDriverLocationsDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "QueryListDriverLocationsDataResolverFnQueryListDriverLocationsDataResolverFnAppSyncFunction6691264A"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "QueryListDriverLocationsDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/queryListDriverLocationsResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ListDriverLocationResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Query.listDriverLocations"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationcreateDriverLocationinit0Function/MutationcreateDriverLocationinit0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateDriverLocationinit0FunctionMutationcreateDriverLocationinit0FunctionAppSyncFunction536DD9F6"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateDriverLocationinit0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationcreateDriverLocationauth0Function/MutationcreateDriverLocationauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateDriverLocationauth0FunctionMutationcreateDriverLocationauth0FunctionAppSyncFunction6088B25B"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateDriverLocationauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationcreateDriverLocationpostAuth0Function/MutationcreateDriverLocationpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationcreateDriverLocationpostAuth0FunctionMutationcreateDriverLocationpostAuth0FunctionAppSyncFunctionD3AE7A3D"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationcreateDriverLocationpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationCreateDriverLocationDataResolverFn/MutationCreateDriverLocationDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationCreateDriverLocationDataResolverFnMutationCreateDriverLocationDataResolverFnAppSyncFunction92755C8D"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationCreateDriverLocationDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/mutationCreateDriverLocationResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CreateDriverLocationResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.createDriverLocation"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationupdateDriverLocationinit0Function/MutationupdateDriverLocationinit0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateDriverLocationinit0FunctionMutationupdateDriverLocationinit0FunctionAppSyncFunction8940CBFE"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateDriverLocationinit0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationupdateDriverLocationauth0Function/MutationupdateDriverLocationauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateDriverLocationauth0FunctionMutationupdateDriverLocationauth0FunctionAppSyncFunction72C99427"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateDriverLocationauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationupdateDriverLocationpostAuth0Function/MutationupdateDriverLocationpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationupdateDriverLocationpostAuth0FunctionMutationupdateDriverLocationpostAuth0FunctionAppSyncFunctionDEB6B4F2"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationupdateDriverLocationpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationUpdateDriverLocationDataResolverFn/MutationUpdateDriverLocationDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationUpdateDriverLocationDataResolverFnMutationUpdateDriverLocationDataResolverFnAppSyncFunction96F869FC"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationUpdateDriverLocationDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/mutationUpdateDriverLocationResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "UpdateDriverLocationResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.updateDriverLocation"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationdeleteDriverLocationauth0Function/MutationdeleteDriverLocationauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationdeleteDriverLocationauth0FunctionMutationdeleteDriverLocationauth0FunctionAppSyncFunction7F262F48"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationdeleteDriverLocationauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationdeleteDriverLocationpostAuth0Function/MutationdeleteDriverLocationpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationdeleteDriverLocationpostAuth0FunctionMutationdeleteDriverLocationpostAuth0FunctionAppSyncFunctionD757A195"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationdeleteDriverLocationpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/MutationDeleteDriverLocationDataResolverFn/MutationDeleteDriverLocationDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MutationDeleteDriverLocationDataResolverFnMutationDeleteDriverLocationDataResolverFnAppSyncFunctionCA9A1126"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "MutationDeleteDriverLocationDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/mutationDeleteDriverLocationResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DeleteDriverLocationResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Mutation.deleteDriverLocation"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptiononCreateDriverLocationauth0Function/SubscriptiononCreateDriverLocationauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateDriverLocationauth0FunctionSubscriptiononCreateDriverLocationauth0FunctionAppSyncFunctionF46F3226"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononCreateDriverLocationauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptiononCreateDriverLocationpostAuth0Function/SubscriptiononCreateDriverLocationpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateDriverLocationpostAuth0FunctionSubscriptiononCreateDriverLocationpostAuth0FunctionAppSyncFunctionBF3BEC31"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononCreateDriverLocationpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptionOnCreateDriverLocationDataResolverFn/SubscriptionOnCreateDriverLocationDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnCreateDriverLocationDataResolverFnSubscriptionOnCreateDriverLocationDataResolverFnAppSyncFunctionD4601F7A"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnCreateDriverLocationDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/subscriptionOnCreateDriverLocationResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononCreateDriverLocationResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onCreateDriverLocation"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptiononUpdateDriverLocationauth0Function/SubscriptiononUpdateDriverLocationauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateDriverLocationauth0FunctionSubscriptiononUpdateDriverLocationauth0FunctionAppSyncFunctionFA989B73"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononUpdateDriverLocationauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptiononUpdateDriverLocationpostAuth0Function/SubscriptiononUpdateDriverLocationpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateDriverLocationpostAuth0FunctionSubscriptiononUpdateDriverLocationpostAuth0FunctionAppSyncFunctionAE59F544"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononUpdateDriverLocationpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptionOnUpdateDriverLocationDataResolverFn/SubscriptionOnUpdateDriverLocationDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnUpdateDriverLocationDataResolverFnSubscriptionOnUpdateDriverLocationDataResolverFnAppSyncFunctionE6421C9E"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnUpdateDriverLocationDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/subscriptionOnUpdateDriverLocationResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononUpdateDriverLocationResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onUpdateDriverLocation"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptiononDeleteDriverLocationauth0Function/SubscriptiononDeleteDriverLocationauth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteDriverLocationauth0FunctionSubscriptiononDeleteDriverLocationauth0FunctionAppSyncFunction53334233"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononDeleteDriverLocationauth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptiononDeleteDriverLocationpostAuth0Function/SubscriptiononDeleteDriverLocationpostAuth0Function.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteDriverLocationpostAuth0FunctionSubscriptiononDeleteDriverLocationpostAuth0FunctionAppSyncFunctionBC8664BC"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptiononDeleteDriverLocationpostAuth0Function"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/SubscriptionOnDeleteDriverLocationDataResolverFn/SubscriptionOnDeleteDriverLocationDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptionOnDeleteDriverLocationDataResolverFnSubscriptionOnDeleteDriverLocationDataResolverFnAppSyncFunction46D6CD0B"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "SubscriptionOnDeleteDriverLocationDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/subscriptionOnDeleteDriverLocationResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SubscriptiononDeleteDriverLocationResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "Subscription.onDeleteDriverLocation"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/DriverLocationOwnerDataResolverFn/DriverLocationOwnerDataResolverFn.AppSyncFunction": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DriverLocationOwnerDataResolverFnDriverLocationOwnerDataResolverFnAppSyncFunctionED9E53A3"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverLocationOwnerDataResolverFn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/driverLocationOwnerResolver": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DriverLocationownerResolver"
+          },
+          {
+            "type": "graphqltransformer:resourceName",
+            "data": "DriverLocation.owner"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/CDKMetadata/Condition": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadataAvailable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResourceB6B82BE1Outputs.amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableManagerCustomProviderframeworkonEvent7AF56DD7Arn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerNestedStackAmplifyTableManagerNestedStackResourceB6B82BE1Outputsamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyTableManagerTableCEF853C6"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPINONEDSDEB31907Name"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/DriverLocation.NestedStack/DriverLocation.NestedStackResource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataDriverLocationNestedStackDriverLocationNestedStackResourceE6D2E499"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsBucket/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsBucket9CCB4ACA"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsBucket/Policy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsBucketPolicyF1C1C548"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsBucket/AutoDeleteObjectsCustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsBucketAutoDeleteObjectsCustomResource437F26F5"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsDeployment/AwsCliLayer/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsDeploymentAwsCliLayerE322F905"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsDeployment/CustomResource-1536MiB/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsDeploymentCustomResource1536MiB21775929"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/DynamoDBModelTableReadIOPS": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBModelTableReadIOPS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/DynamoDBModelTableWriteIOPS": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBModelTableWriteIOPS"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/DynamoDBBillingMode": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBBillingMode"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/DynamoDBEnablePointInTimeRecovery": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBEnablePointInTimeRecovery"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/DynamoDBEnableServerSideEncryption": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DynamoDBEnableServerSideEncryption"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/Custom::S3AutoDeleteObjectsCustomResourceProvider": [
+          {
+            "type": "aws:cdk:is-custom-resource-handler-customResourceProvider",
+            "data": true
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/Custom::S3AutoDeleteObjectsCustomResourceProvider/Role": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/Custom::S3AutoDeleteObjectsCustomResourceProvider/Handler": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiB": [
+          {
+            "type": "aws:cdk:is-custom-resource-handler-singleton",
+            "data": true
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+            "data": 2
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-singleton",
+            "data": true
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+            "data": 2
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiB/ServiceRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiBServiceRoleA41FC8C2"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiB/ServiceRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiBServiceRoleDefaultPolicyFF1C635B"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiB/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiBC5D8AB21"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/modelIntrospectionSchemaBucket/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "modelIntrospectionSchemaBucketF566B665"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/modelIntrospectionSchemaBucket/Policy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "modelIntrospectionSchemaBucketPolicy4DAB0D15"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/modelIntrospectionSchemaBucket/AutoDeleteObjectsCustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "modelIntrospectionSchemaBucketAutoDeleteObjectsCustomResourceFE57309F"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/modelIntrospectionSchemaBucketDeployment/AwsCliLayer/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "modelIntrospectionSchemaBucketDeploymentAwsCliLayer13C432F7"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/modelIntrospectionSchemaBucketDeployment/CustomResource-1536MiB/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "modelIntrospectionSchemaBucketDeploymentCustomResource1536MiB104B97EC"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/AMPLIFY_DATA_GRAPHQL_ENDPOINTParameter/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AMPLIFYDATAGRAPHQLENDPOINTParameter1C2CBB16"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/AMPLIFY_DATA_MODEL_INTROSPECTION_SCHEMA_BUCKET_NAMEParameter/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AMPLIFYDATAMODELINTROSPECTIONSCHEMABUCKETNAMEParameter47BF4F44"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/AMPLIFY_DATA_MODEL_INTROSPECTION_SCHEMA_KEYParameter/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AMPLIFYDATAMODELINTROSPECTIONSCHEMAKEYParameterB6AEAE8A"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/AMPLIFY_DATA_DEFAULT_NAMEParameter/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AMPLIFYDATADEFAULTNAMEParameterE7C23CC4"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/CDKMetadata/Condition": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadataAvailable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthUserPool5B4F9343Ref": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthUserPool5B4F9343Ref"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthauthenticatedUserRole630B90BERef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthunauthenticatedUserRoleFBE10E26Ref"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputs.amplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5authNestedStackauthNestedStackResource2E00FB62Outputsamplifyridesharethemagendranssandbox69bfcf36c5authamplifyAuthIdentityPoolE53EDB0CRef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AGraphQLUrl": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AGraphQLUrl"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data/amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsDeploymentCustomResource1536MiB7953FEAEDestinationBucketArn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsDeploymentCustomResource1536MiB7953FEAEDestinationBucketArn"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/data.NestedStack/data.NestedStackResource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "data7552DF31"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/awsAppsyncApiId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "awsAppsyncApiId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/awsAppsyncApiEndpoint": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "awsAppsyncApiEndpoint"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/awsAppsyncAuthenticationType": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "awsAppsyncAuthenticationType"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/awsAppsyncRegion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "awsAppsyncRegion"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/amplifyApiModelSchemaS3Uri": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyApiModelSchemaS3Uri"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/awsAppsyncAdditionalAuthenticationTypes": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "awsAppsyncAdditionalAuthenticationTypes"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/function/dispatchRide-lambda/ServiceRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "dispatchRidelambdaServiceRole67C1127F"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/function/dispatchRide-lambda/ServiceRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "dispatchRidelambdaServiceRoleDefaultPolicy8428498D"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/function/dispatchRide-lambda/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "dispatchRidelambda8FA7507C"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/function/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/function/CDKMetadata/Condition": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadataAvailable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/function/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataNestedStackdataNestedStackResourceD789E663Outputs.amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataNestedStackdataNestedStackResourceD789E663Outputsamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AApiId"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/function/reference-to-amplifyridesharethemagendranssandbox69bfcf36c5dataNestedStackdataNestedStackResourceD789E663Outputs.amplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AGraphQLUrl": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "referencetoamplifyridesharethemagendranssandbox69bfcf36c5dataNestedStackdataNestedStackResourceD789E663Outputsamplifyridesharethemagendranssandbox69bfcf36c5dataamplifyDataGraphQLAPID801843AGraphQLUrl"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/function/amplifyridesharethemagendranssandbox69bfcf36c5functiondispatchRidelambdaEA4D6C1CRef": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "amplifyridesharethemagendranssandbox69bfcf36c5functiondispatchRidelambdaEA4D6C1CRef"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/function.NestedStack/function.NestedStackResource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "function1351588B"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/definedFunctions": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "definedFunctions"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/CDKMetadata/Condition": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadataAvailable"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/BootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BootstrapVersion"
+          }
+        ],
+        "/amplify-rideshare-themagendrans-sandbox-69bfcf36c5/CheckBootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CheckBootstrapVersion"
+          }
+        ]
+      },
+      "displayName": "amplify-rideshare-themagendrans-sandbox-69bfcf36c5"
+    },
+    "Tree": {
+      "type": "cdk:tree",
+      "properties": {
+        "file": "tree.json"
+      }
+    },
+    "aws-cdk-lib/feature-flag-report": {
+      "type": "cdk:feature-flag-report",
+      "properties": {
+        "module": "aws-cdk-lib",
+        "flags": {
+          "@aws-cdk/aws-signer:signingProfileNamePassedToCfn": {
+            "recommendedValue": true,
+            "explanation": "Pass signingProfileName to CfnSigningProfile"
+          },
+          "@aws-cdk/core:newStyleStackSynthesis": {
+            "recommendedValue": true,
+            "explanation": "Switch to new stack synthesis method which enables CI/CD",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/core:stackRelativeExports": {
+            "recommendedValue": true,
+            "explanation": "Name exports based on the construct paths relative to the stack, rather than the global construct path",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/aws-ecs-patterns:secGroupsDisablesImplicitOpenListener": {
+            "recommendedValue": true,
+            "explanation": "Disable implicit openListener when custom security groups are provided"
+          },
+          "@aws-cdk/aws-rds:lowercaseDbIdentifier": {
+            "recommendedValue": true,
+            "explanation": "Force lowercasing of RDS Cluster names in CDK",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/aws-apigateway:usagePlanKeyOrderInsensitiveId": {
+            "recommendedValue": true,
+            "explanation": "Allow adding/removing multiple UsagePlanKeys independently",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/aws-lambda:recognizeVersionProps": {
+            "recommendedValue": true,
+            "explanation": "Enable this feature flag to opt in to the updated logical id calculation for Lambda Version created using the  `fn.currentVersion`.",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/aws-lambda:recognizeLayerVersion": {
+            "recommendedValue": true,
+            "explanation": "Enable this feature flag to opt in to the updated logical id calculation for Lambda Version created using the `fn.currentVersion`."
+          },
+          "@aws-cdk/aws-cloudfront:defaultSecurityPolicyTLSv1.2_2021": {
+            "recommendedValue": true,
+            "explanation": "Enable this feature flag to have cloudfront distributions use the security policy TLSv1.2_2021 by default.",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/core:checkSecretUsage": {
+            "recommendedValue": true,
+            "explanation": "Enable this flag to make it impossible to accidentally use SecretValues in unsafe locations"
+          },
+          "@aws-cdk/core:target-partitions": {
+            "recommendedValue": [
+              "aws",
+              "aws-cn"
+            ],
+            "explanation": "What regions to include in lookup tables of environment agnostic stacks"
+          },
+          "@aws-cdk-containers/ecs-service-extensions:enableDefaultLogDriver": {
+            "recommendedValue": true,
+            "explanation": "ECS extensions will automatically add an `awslogs` driver if no logging is specified"
+          },
+          "@aws-cdk/aws-ec2:uniqueImdsv2TemplateName": {
+            "recommendedValue": true,
+            "explanation": "Enable this feature flag to have Launch Templates generated by the `InstanceRequireImdsv2Aspect` use unique names."
+          },
+          "@aws-cdk/aws-ecs:arnFormatIncludesClusterName": {
+            "recommendedValue": true,
+            "explanation": "ARN format used by ECS. In the new ARN format, the cluster name is part of the resource ID."
+          },
+          "@aws-cdk/aws-iam:minimizePolicies": {
+            "recommendedValue": true,
+            "explanation": "Minimize IAM policies by combining Statements"
+          },
+          "@aws-cdk/core:validateSnapshotRemovalPolicy": {
+            "recommendedValue": true,
+            "explanation": "Error on snapshot removal policies on resources that do not support it."
+          },
+          "@aws-cdk/aws-codepipeline:crossAccountKeyAliasStackSafeResourceName": {
+            "recommendedValue": true,
+            "explanation": "Generate key aliases that include the stack name"
+          },
+          "@aws-cdk/aws-s3:createDefaultLoggingPolicy": {
+            "recommendedValue": true,
+            "explanation": "Enable this feature flag to create an S3 bucket policy by default in cases where an AWS service would automatically create the Policy if one does not exist."
+          },
+          "@aws-cdk/aws-sns-subscriptions:restrictSqsDescryption": {
+            "recommendedValue": true,
+            "explanation": "Restrict KMS key policy for encrypted Queues a bit more"
+          },
+          "@aws-cdk/aws-apigateway:disableCloudWatchRole": {
+            "recommendedValue": true,
+            "explanation": "Make default CloudWatch Role behavior safe for multiple API Gateways in one environment"
+          },
+          "@aws-cdk/core:enablePartitionLiterals": {
+            "recommendedValue": true,
+            "explanation": "Make ARNs concrete if AWS partition is known"
+          },
+          "@aws-cdk/aws-events:eventsTargetQueueSameAccount": {
+            "recommendedValue": true,
+            "explanation": "Event Rules may only push to encrypted SQS queues in the same account"
+          },
+          "@aws-cdk/aws-ecs:disableExplicitDeploymentControllerForCircuitBreaker": {
+            "recommendedValue": true,
+            "explanation": "Avoid setting the \"ECS\" deployment controller when adding a circuit breaker"
+          },
+          "@aws-cdk/aws-iam:importedRoleStackSafeDefaultPolicyName": {
+            "recommendedValue": true,
+            "explanation": "Enable this feature to create default policy names for imported roles that depend on the stack the role is in."
+          },
+          "@aws-cdk/aws-s3:serverAccessLogsUseBucketPolicy": {
+            "recommendedValue": true,
+            "explanation": "Use S3 Bucket Policy instead of ACLs for Server Access Logging"
+          },
+          "@aws-cdk/aws-route53-patters:useCertificate": {
+            "recommendedValue": true,
+            "explanation": "Use the official `Certificate` resource instead of `DnsValidatedCertificate`"
+          },
+          "@aws-cdk/customresources:installLatestAwsSdkDefault": {
+            "recommendedValue": false,
+            "explanation": "Whether to install the latest SDK by default in AwsCustomResource"
+          },
+          "@aws-cdk/aws-rds:databaseProxyUniqueResourceName": {
+            "recommendedValue": true,
+            "explanation": "Use unique resource name for Database Proxy"
+          },
+          "@aws-cdk/aws-codedeploy:removeAlarmsFromDeploymentGroup": {
+            "recommendedValue": true,
+            "explanation": "Remove CloudWatch alarms from deployment group"
+          },
+          "@aws-cdk/aws-apigateway:authorizerChangeDeploymentLogicalId": {
+            "recommendedValue": true,
+            "explanation": "Include authorizer configuration in the calculation of the API deployment logical ID."
+          },
+          "@aws-cdk/aws-ec2:launchTemplateDefaultUserData": {
+            "recommendedValue": true,
+            "explanation": "Define user data for a launch template by default when a machine image is provided."
+          },
+          "@aws-cdk/aws-secretsmanager:useAttachedSecretResourcePolicyForSecretTargetAttachments": {
+            "recommendedValue": true,
+            "explanation": "SecretTargetAttachments uses the ResourcePolicy of the attached Secret."
+          },
+          "@aws-cdk/aws-redshift:columnId": {
+            "recommendedValue": true,
+            "explanation": "Whether to use an ID to track Redshift column changes"
+          },
+          "@aws-cdk/aws-stepfunctions-tasks:enableEmrServicePolicyV2": {
+            "recommendedValue": true,
+            "explanation": "Enable AmazonEMRServicePolicy_v2 managed policies"
+          },
+          "@aws-cdk/aws-ec2:restrictDefaultSecurityGroup": {
+            "recommendedValue": true,
+            "explanation": "Restrict access to the VPC default security group"
+          },
+          "@aws-cdk/aws-apigateway:requestValidatorUniqueId": {
+            "recommendedValue": true,
+            "explanation": "Generate a unique id for each RequestValidator added to a method"
+          },
+          "@aws-cdk/aws-kms:aliasNameRef": {
+            "recommendedValue": true,
+            "explanation": "KMS Alias name and keyArn will have implicit reference to KMS Key"
+          },
+          "@aws-cdk/aws-kms:applyImportedAliasPermissionsToPrincipal": {
+            "recommendedValue": true,
+            "explanation": "Enable grant methods on Aliases imported by name to use kms:ResourceAliases condition"
+          },
+          "@aws-cdk/aws-autoscaling:generateLaunchTemplateInsteadOfLaunchConfig": {
+            "recommendedValue": true,
+            "explanation": "Generate a launch template when creating an AutoScalingGroup"
+          },
+          "@aws-cdk/core:includePrefixInUniqueNameGeneration": {
+            "recommendedValue": true,
+            "explanation": "Include the stack prefix in the stack name generation process"
+          },
+          "@aws-cdk/aws-efs:denyAnonymousAccess": {
+            "recommendedValue": true,
+            "explanation": "EFS denies anonymous clients accesses"
+          },
+          "@aws-cdk/aws-opensearchservice:enableOpensearchMultiAzWithStandby": {
+            "recommendedValue": true,
+            "explanation": "Enables support for Multi-AZ with Standby deployment for opensearch domains"
+          },
+          "@aws-cdk/aws-lambda-nodejs:useLatestRuntimeVersion": {
+            "recommendedValue": true,
+            "explanation": "Enables aws-lambda-nodejs.Function to use the latest available NodeJs runtime as the default"
+          },
+          "@aws-cdk/aws-efs:mountTargetOrderInsensitiveLogicalId": {
+            "recommendedValue": true,
+            "explanation": "When enabled, mount targets will have a stable logicalId that is linked to the associated subnet."
+          },
+          "@aws-cdk/aws-rds:auroraClusterChangeScopeOfInstanceParameterGroupWithEachParameters": {
+            "recommendedValue": true,
+            "explanation": "When enabled, a scope of InstanceParameterGroup for AuroraClusterInstance with each parameters will change."
+          },
+          "@aws-cdk/aws-appsync:useArnForSourceApiAssociationIdentifier": {
+            "recommendedValue": true,
+            "explanation": "When enabled, will always use the arn for identifiers for CfnSourceApiAssociation in the GraphqlApi construct rather than id."
+          },
+          "@aws-cdk/aws-rds:preventRenderingDeprecatedCredentials": {
+            "recommendedValue": true,
+            "explanation": "When enabled, creating an RDS database cluster from a snapshot will only render credentials for snapshot credentials."
+          },
+          "@aws-cdk/aws-codepipeline-actions:useNewDefaultBranchForCodeCommitSource": {
+            "recommendedValue": true,
+            "explanation": "When enabled, the CodeCommit source action is using the default branch name 'main'."
+          },
+          "@aws-cdk/aws-cloudwatch-actions:changeLambdaPermissionLogicalIdForLambdaAction": {
+            "recommendedValue": true,
+            "explanation": "When enabled, the logical ID of a Lambda permission for a Lambda action includes an alarm ID."
+          },
+          "@aws-cdk/aws-codepipeline:crossAccountKeysDefaultValueToFalse": {
+            "recommendedValue": true,
+            "explanation": "Enables Pipeline to set the default value for crossAccountKeys to false."
+          },
+          "@aws-cdk/aws-codepipeline:defaultPipelineTypeToV2": {
+            "recommendedValue": true,
+            "explanation": "Enables Pipeline to set the default pipeline type to V2."
+          },
+          "@aws-cdk/aws-kms:reduceCrossAccountRegionPolicyScope": {
+            "recommendedValue": true,
+            "explanation": "When enabled, IAM Policy created from KMS key grant will reduce the resource scope to this key only."
+          },
+          "@aws-cdk/pipelines:reduceAssetRoleTrustScope": {
+            "recommendedValue": true,
+            "explanation": "Remove the root account principal from PipelineAssetsFileRole trust policy",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/aws-eks:nodegroupNameAttribute": {
+            "recommendedValue": true,
+            "explanation": "When enabled, nodegroupName attribute of the provisioned EKS NodeGroup will not have the cluster name prefix."
+          },
+          "@aws-cdk/aws-ec2:ebsDefaultGp3Volume": {
+            "recommendedValue": true,
+            "explanation": "When enabled, the default volume type of the EBS volume will be GP3"
+          },
+          "@aws-cdk/aws-ecs:removeDefaultDeploymentAlarm": {
+            "recommendedValue": true,
+            "explanation": "When enabled, remove default deployment alarm settings"
+          },
+          "@aws-cdk/custom-resources:logApiResponseDataPropertyTrueDefault": {
+            "recommendedValue": false,
+            "explanation": "When enabled, the custom resource used for `AwsCustomResource` will configure the `logApiResponseData` property as true by default"
+          },
+          "@aws-cdk/aws-s3:keepNotificationInImportedBucket": {
+            "recommendedValue": false,
+            "explanation": "When enabled, Adding notifications to a bucket in the current stack will not remove notification from imported stack."
+          },
+          "@aws-cdk/aws-stepfunctions-tasks:useNewS3UriParametersForBedrockInvokeModelTask": {
+            "recommendedValue": true,
+            "explanation": "When enabled, use new props for S3 URI field in task definition of state machine for bedrock invoke model.",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/core:explicitStackTags": {
+            "recommendedValue": true,
+            "explanation": "When enabled, stack tags need to be assigned explicitly on a Stack."
+          },
+          "@aws-cdk/aws-ecs:reduceEc2FargateCloudWatchPermissions": {
+            "recommendedValue": true,
+            "explanation": "When enabled, we will only grant the necessary permissions when users specify cloudwatch log group through logConfiguration"
+          },
+          "@aws-cdk/aws-dynamodb:resourcePolicyPerReplica": {
+            "recommendedValue": true,
+            "explanation": "When enabled will allow you to specify a resource policy per replica, and not copy the source table policy to all replicas"
+          },
+          "@aws-cdk/aws-ec2:ec2SumTImeoutEnabled": {
+            "recommendedValue": true,
+            "explanation": "When enabled, initOptions.timeout and resourceSignalTimeout values will be summed together."
+          },
+          "@aws-cdk/aws-appsync:appSyncGraphQLAPIScopeLambdaPermission": {
+            "recommendedValue": true,
+            "explanation": "When enabled, a Lambda authorizer Permission created when using GraphqlApi will be properly scoped with a SourceArn."
+          },
+          "@aws-cdk/aws-rds:setCorrectValueForDatabaseInstanceReadReplicaInstanceResourceId": {
+            "recommendedValue": true,
+            "explanation": "When enabled, the value of property `instanceResourceId` in construct `DatabaseInstanceReadReplica` will be set to the correct value which is `DbiResourceId` instead of currently `DbInstanceArn`"
+          },
+          "@aws-cdk/core:cfnIncludeRejectComplexResourceUpdateCreatePolicyIntrinsics": {
+            "recommendedValue": true,
+            "explanation": "When enabled, CFN templates added with `cfn-include` will error if the template contains Resource Update or Create policies with CFN Intrinsics that include non-primitive values."
+          },
+          "@aws-cdk/aws-lambda-nodejs:sdkV3ExcludeSmithyPackages": {
+            "recommendedValue": true,
+            "explanation": "When enabled, both `@aws-sdk` and `@smithy` packages will be excluded from the Lambda Node.js 18.x runtime to prevent version mismatches in bundled applications."
+          },
+          "@aws-cdk/aws-stepfunctions-tasks:fixRunEcsTaskPolicy": {
+            "recommendedValue": true,
+            "explanation": "When enabled, the resource of IAM Run Ecs policy generated by SFN EcsRunTask will reference the definition, instead of constructing ARN."
+          },
+          "@aws-cdk/aws-ec2:bastionHostUseAmazonLinux2023ByDefault": {
+            "recommendedValue": true,
+            "explanation": "When enabled, the BastionHost construct will use the latest Amazon Linux 2023 AMI, instead of Amazon Linux 2."
+          },
+          "@aws-cdk/core:aspectStabilization": {
+            "recommendedValue": true,
+            "explanation": "When enabled, a stabilization loop will be run when invoking Aspects during synthesis.",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/aws-route53-targets:userPoolDomainNameMethodWithoutCustomResource": {
+            "recommendedValue": true,
+            "explanation": "When enabled, use a new method for DNS Name of user pool domain target without creating a custom resource."
+          },
+          "@aws-cdk/aws-elasticloadbalancingV2:albDualstackWithoutPublicIpv4SecurityGroupRulesDefault": {
+            "recommendedValue": true,
+            "explanation": "When enabled, the default security group ingress rules will allow IPv6 ingress from anywhere"
+          },
+          "@aws-cdk/aws-iam:oidcRejectUnauthorizedConnections": {
+            "recommendedValue": true,
+            "explanation": "When enabled, the default behaviour of OIDC provider will reject unauthorized connections"
+          },
+          "@aws-cdk/core:enableAdditionalMetadataCollection": {
+            "recommendedValue": true,
+            "explanation": "When enabled, CDK will expand the scope of usage data collected to better inform CDK development and improve communication for security concerns and emerging issues."
+          },
+          "@aws-cdk/aws-lambda:createNewPoliciesWithAddToRolePolicy": {
+            "recommendedValue": false,
+            "explanation": "[Deprecated] When enabled, Lambda will create new inline policies with AddToRolePolicy instead of adding to the Default Policy Statement"
+          },
+          "@aws-cdk/aws-s3:setUniqueReplicationRoleName": {
+            "recommendedValue": true,
+            "explanation": "When enabled, CDK will automatically generate a unique role name that is used for s3 object replication."
+          },
+          "@aws-cdk/pipelines:reduceStageRoleTrustScope": {
+            "recommendedValue": true,
+            "explanation": "Remove the root account principal from Stage addActions trust policy",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/aws-events:requireEventBusPolicySid": {
+            "recommendedValue": true,
+            "explanation": "When enabled, grantPutEventsTo() will use resource policies with Statement IDs for service principals."
+          },
+          "@aws-cdk/core:aspectPrioritiesMutating": {
+            "recommendedValue": true,
+            "explanation": "When set to true, Aspects added by the construct library on your behalf will be given a priority of MUTATING."
+          },
+          "@aws-cdk/aws-dynamodb:retainTableReplica": {
+            "recommendedValue": true,
+            "explanation": "When enabled, table replica will be default to the removal policy of source table unless specified otherwise."
+          },
+          "@aws-cdk/cognito:logUserPoolClientSecretValue": {
+            "recommendedValue": false,
+            "explanation": "When disabled, the value of the user pool client secret will not be logged in the custom resource lambda function logs."
+          },
+          "@aws-cdk/pipelines:reduceCrossAccountActionRoleTrustScope": {
+            "recommendedValue": true,
+            "explanation": "When enabled, scopes down the trust policy for the cross-account action role",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/aws-stepfunctions:useDistributedMapResultWriterV2": {
+            "recommendedValue": true,
+            "explanation": "When enabled, the resultWriterV2 property of DistributedMap will be used insted of resultWriter"
+          },
+          "@aws-cdk/s3-notifications:addS3TrustKeyPolicyForSnsSubscriptions": {
+            "recommendedValue": true,
+            "explanation": "Add an S3 trust policy to a KMS key resource policy for SNS subscriptions."
+          },
+          "@aws-cdk/aws-ec2:requirePrivateSubnetsForEgressOnlyInternetGateway": {
+            "recommendedValue": true,
+            "explanation": "When enabled, the EgressOnlyGateway resource is only created if private subnets are defined in the dual-stack VPC."
+          },
+          "@aws-cdk/aws-ec2-alpha:useResourceIdForVpcV2Migration": {
+            "recommendedValue": false,
+            "explanation": "When enabled, use resource IDs for VPC V2 migration"
+          },
+          "@aws-cdk/aws-s3:publicAccessBlockedByDefault": {
+            "recommendedValue": true,
+            "explanation": "When enabled, setting any combination of options for BlockPublicAccess will automatically set true for any options not defined."
+          },
+          "@aws-cdk/aws-lambda:useCdkManagedLogGroup": {
+            "recommendedValue": true,
+            "explanation": "When enabled, CDK creates and manages loggroup for the lambda function"
+          },
+          "@aws-cdk/aws-elasticloadbalancingv2:networkLoadBalancerWithSecurityGroupByDefault": {
+            "recommendedValue": true,
+            "explanation": "When enabled, Network Load Balancer will be created with a security group by default."
+          },
+          "@aws-cdk/aws-stepfunctions-tasks:httpInvokeDynamicJsonPathEndpoint": {
+            "recommendedValue": true,
+            "explanation": "When enabled, allows using a dynamic apiEndpoint with JSONPath format in HttpInvoke tasks.",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/aws-ecs-patterns:uniqueTargetGroupId": {
+            "recommendedValue": true,
+            "explanation": "When enabled, ECS patterns will generate unique target group IDs to prevent conflicts during load balancer replacement"
+          },
+          "@aws-cdk/aws-route53-patterns:useDistribution": {
+            "recommendedValue": true,
+            "explanation": "Use the `Distribution` resource instead of `CloudFrontWebDistribution`"
+          }
+        }
+      }
+    }
+  },
+  "minimumCliVersion": "2.1033.0"
+}

@@ -1,0 +1,73 @@
+enum UserRole {
+  RIDER
+  DRIVER
+}
+
+enum RequestStatus {
+  REQUESTED
+  MATCHED
+  CANCELLED
+}
+
+enum RideStatus {
+  MATCHED
+  DRIVER_EN_ROUTE
+  IN_PROGRESS
+  COMPLETED
+}
+
+type User @model @auth(rules: [{allow: owner, ownerField: "owner"},
+  {allow: private, operations: [read]}])
+{
+  email: String!
+  name: String!
+  role: UserRole!
+  phone: String
+}
+
+type DriverProfile @model @auth(rules: [{allow: owner, ownerField: "owner"},
+  {allow: private, operations: [read]}])
+{
+  userId: String!
+  isOnline: Boolean!
+  vehicleMake: String!
+  vehicleModel: String!
+  vehiclePlate: String!
+  rating: Float
+  totalRides: Int
+}
+
+type RideRequest @model @auth(rules: [{allow: owner, ownerField: "owner"},
+  {allow: groups, operations: [read, update], groups: ["drivers"]}])
+{
+  riderId: String!
+  originLat: Float!
+  originLng: Float!
+  originAddress: String!
+  destLat: Float!
+  destLng: Float!
+  destAddress: String!
+  status: RequestStatus!
+}
+
+type Ride @model @auth(rules: [{allow: owner, ownerField: "riderId"},
+  {allow: owner, ownerField: "driverId"}])
+{
+  rideRequestId: String!
+  driverId: String!
+  riderId: String!
+  status: RideStatus!
+  driverETA: Int
+  startedAt: AWSDateTime
+  completedAt: AWSDateTime
+  fareEstimate: Float
+}
+
+type DriverLocation @model @auth(rules: [{allow: owner, ownerField: "owner"},
+  {allow: private, operations: [read]}])
+{
+  driverId: String!
+  lat: Float!
+  lng: Float!
+  heading: Float
+}
