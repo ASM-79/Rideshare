@@ -1,25 +1,106 @@
-# Node.js
+# ============================================================
+# Node / npm
+# ============================================================
 node_modules/
-.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ============================================================
+# Next.js
+# ============================================================
 .next/
 out/
+.vercel
 
-# Swift
-.DS_Store
-*.swp
-*.lock
-*.tmp
-*.log
+# ============================================================
+# AWS Amplify
+# ============================================================
+amplify/\#current-cloud-backend
+amplify/.config/local-*
+amplify/logs
+amplify/mock-data
+amplify/mock-api-resources
+amplify/backend/amplify-meta.json
+amplify/backend/.temp
+build/
+dist/
+.amplify-hosting
+amplify_outputs.json
+aws-exports.js
+src/aws-exports.js
+
+# ============================================================
+# Xcode / iOS
+# ============================================================
+## Build output
 build/
 DerivedData/
-*.xcuserdatad/
+*.xcarchive
 
-# Amplify
-amplify-build-config.json
-amplify-gradle-config.json
-amplifytools.xcconfig
+## Xcode user state
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/contents.xcworkspacedata
+*.xcuserstate
+*.xccheckout
+*.moved-aside
 
-# General
+## Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+## Swift Package Manager
+.build/
+.swiftpm/
+
+## CocoaPods
+Pods/
+*.xcworkspace
+
+## Carthage
+Carthage/Build/
+
+## Code coverage
+*.xcresult
+
+# ============================================================
+# Environment / secrets
+# ============================================================
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# ============================================================
+# macOS
+# ============================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+
+# ============================================================
+# Editors / IDEs
+# ============================================================
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+
+# ============================================================
+# Misc
+# ============================================================
 *.log
+*.tsbuildinfo
+next-env.d.ts
