@@ -37,8 +37,17 @@ final class AuthService {
     // MARK: - Sign In / Out
 
     func signIn(email: String, password: String) async throws {
-        // Skip if a session already exists (e.g. called after confirmSignUp)
-        if (try? await Amplify.Auth.getCurrentUser()) != nil { return }
+        // Skip re-auth only if the cached session already belongs to this email
+        // (e.g. continuing straight from sign-up/onboarding). Any other case —
+        // including a different email/password typed at the login screen —
+        // must go through a real Cognito credential check below.
+        if let current = try? await Amplify.Auth.getCurrentUser(),
+           current.username.caseInsensitiveCompare(email) == .orderedSame {
+            return
+        }
+        if (try? await Amplify.Auth.getCurrentUser()) != nil {
+            await signOut()
+        }
         let result = try await Amplify.Auth.signIn(username: email, password: password)
         guard result.isSignedIn else {
             throw AuthServiceError.signInIncomplete
