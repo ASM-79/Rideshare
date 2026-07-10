@@ -54,9 +54,9 @@ All resources are in: **us-east-1 (N. Virginia)**
 ### Cognito — Authentication
 | Resource | Value |
 |----------|-------|
-| User Pool ID | `us-east-1_aiTnF9Rqz` |
-| User Pool Client ID | `5grjvnhr78clodgcncbgq67cln` |
-| Identity Pool ID | `us-east-1:9cd9d697-da15-42ec-8143-39bbc673c046` |
+| User Pool ID | `us-east-1_r10oPQX7k` |
+| User Pool Client ID | `2lbkh0uqbqfbhikhattsollp41` |
+| Identity Pool ID | `us-east-1:723a557d-9be5-4f47-9de9-0d3a902c1c3e` |
 | Groups | `riders`, `drivers` |
 
 **What it does:** Stores every user account. When someone signs up with email + password,
@@ -64,15 +64,15 @@ a record is created here. The User Pool Client ID is what the iOS app uses to ta
 The Identity Pool is used to grant temporary AWS credentials to logged-in users
 (needed for IAM-authorized AppSync calls).
 
-**Find it:** AWS Console → Cognito → User pools → `us-east-1_aiTnF9Rqz`
+**Find it:** AWS Console → Cognito → User pools → `us-east-1_r10oPQX7k`
 
 ---
 
 ### AppSync — GraphQL API
 | Resource | Value |
 |----------|-------|
-| API ID | `chfd7pp3czfhlgumala4b5v5ke` |
-| GraphQL Endpoint | `https://chfd7pp3czfhlgumala4b5v5ke.appsync-api.us-east-1.amazonaws.com/graphql` |
+| API ID | `eedcseipjbekpm7hzavlxcs6ve` |
+| GraphQL Endpoint | `https://eedcseipjbekpm7hzavlxcs6ve.appsync-api.us-east-1.amazonaws.com/graphql` |
 | Default Auth | Cognito User Pools (JWT token) |
 | Secondary Auth | IAM (used by Lambda) |
 
@@ -80,23 +80,28 @@ The Identity Pool is used to grant temporary AWS credentials to logged-in users
 Every read, write, and real-time subscription goes through this URL.
 AppSync auto-generates CRUD operations for every model in the schema.
 
-**Find it:** AWS Console → AppSync → APIs → select the API with ID `chfd7pp3czfhlgumala4b5v5ke`
+**Find it:** AWS Console → AppSync → APIs → `amplifyData`
 
 ---
 
 ### DynamoDB — Database Tables
-Each model in the schema gets its own DynamoDB table. Table names follow the pattern
-`ModelName-<apiId>-NONE` for sandbox environments.
+Amplify-generated tables follow the pattern `ModelName-<apiId>-NONE`.
+The `DriverRoute` table was created manually and is named simply `DriverRoute`.
 
 | Table | Stores |
 |-------|--------|
-| `User-chfd7pp3czfhlgumala4b5v5ke-NONE` | One record per signed-up user |
-| `DriverProfile-chfd7pp3czfhlgumala4b5v5ke-NONE` | Driver vehicle info, online status |
-| `RideRequest-chfd7pp3czfhlgumala4b5v5ke-NONE` | Every ride request a rider creates |
-| `Ride-chfd7pp3czfhlgumala4b5v5ke-NONE` | Active/completed rides (matched rider+driver) |
-| `DriverLocation-chfd7pp3czfhlgumala4b5v5ke-NONE` | GPS coordinates, updated every 5 seconds |
+| `User-eedcseipjbekpm7hzavlxcs6ve-NONE` | One record per signed-up user |
+| `DriverProfile-eedcseipjbekpm7hzavlxcs6ve-NONE` | Driver vehicle info, online status |
+| `RideRequest-eedcseipjbekpm7hzavlxcs6ve-NONE` | Every ride request a rider creates |
+| `Ride-eedcseipjbekpm7hzavlxcs6ve-NONE` | Active/completed rides (matched rider+driver) |
+| `DriverLocation-eedcseipjbekpm7hzavlxcs6ve-NONE` | GPS coordinates, updated every 5 seconds |
+| `DriverRoute` | Driver-scheduled routes with times and flexibility |
 
-**Find them:** AWS Console → DynamoDB → Tables → filter by `chfd7pp3czfhlgumala4b5v5ke`
+**Find them:** AWS Console → DynamoDB → Tables
+
+#### DriverRoute GSI
+The `DriverRoute` table has a Global Secondary Index named **`byDriver`** with partition key `driverId`.
+This allows efficient querying of all scheduled routes for a specific driver.
 
 ---
 
@@ -227,7 +232,7 @@ This is just the declaration — the actual logic is in `handler.ts`.
 Step by step what it does when invoked:
 1. Receives `{ rideRequestId, originLat, originLng }` as input
 2. Calls AppSync to fetch the RideRequest record (verifies it exists and is REQUESTED)
-3. Calls AppSync to list all DriverProfiles where `isOnline = true`
+3. Calls AppSync to list all DriverProfiles where `isOnline = true``
 4. For each online driver, fetches their latest DriverLocation record
 5. Calculates the straight-line distance (Haversine formula) from pickup to each driver
 6. Sorts drivers by distance, picks the nearest one
@@ -322,16 +327,22 @@ because `Codable` uses them for JSON decoding.
 | `RideRequest` | `RideRequest-...-NONE` | riderId, origin/dest coords, status |
 | `Ride` | `Ride-...-NONE` | driverId, riderId, status, ETA |
 | `DriverLocation` | `DriverLocation-...-NONE` | driverId, lat, lng, heading |
+| `DriverRoute` | `DriverRoute` | driverId, startTime, endTime, start/dest coords, timeFreedomMinutes, status |
 
 Also defines the enums:
 - `UserRole` (.rider / .driver) with raw values "RIDER" / "DRIVER" matching the backend
 - `RequestStatus` (.requested / .matched / .cancelled)
 - `RideStatus` (.matched / .driverEnRoute / .inProgress / .completed / .cancelled)
+- `DriverRouteStatus` (.scheduled / .active / .completed / .cancelled)
 
 The `RideStatus.next` computed property encodes the state machine:
 ```
 matched → driverEnRoute → inProgress → completed (then nil, terminal)
 ```
+
+`DriverRoute` has two computed properties:
+- `startCoordinate` — `CLLocationCoordinate2D` from `startLat`/`startLng`
+- `destCoordinate` — `CLLocationCoordinate2D` from `destLat`/`destLng`
 
 ---
 
@@ -366,10 +377,10 @@ mutation CreateUser($input: CreateUserInput!) {
 }
 ```
 
-To the AppSync endpoint: `https://chfd7pp3czfhlgumala4b5v5ke.appsync-api.us-east-1.amazonaws.com/graphql`
+To the AppSync endpoint: `https://eedcseipjbekpm7hzavlxcs6ve.appsync-api.us-east-1.amazonaws.com/graphql`
 
 AppSync receives the mutation, runs its resolver, and writes the item to DynamoDB table
-`User-chfd7pp3czfhlgumala4b5v5ke-NONE`.
+`User-eedcseipjbekpm7hzavlxcs6ve-NONE`.
 
 The private `query()` and `mutate()` helpers at the bottom handle the
 `Amplify.API.query/mutate` calls and unwrap the `Result<T, Error>` automatically.
@@ -415,18 +426,60 @@ protocol DispatchService {
 }
 ```
 
-Two implementations:
+Three implementations:
 
-**MockDispatchService** (currently active — the default in `RideRequestViewModel`):
+**MockDispatchService**:
 - Waits 1.5 seconds (simulates network delay)
 - Returns a fake `Ride` with `driverId = "mock-driver-001"` and ETA = 4 min
 - Does NOT talk to AWS at all
-- Used during development so you don't need a real driver online
 
-**AmplifyDispatchService** (real, ready to swap in):
+**RouteMatchDispatchService** (currently active — the default in `RideRequestViewModel`):
+- Calls `DriverRouteService.listScheduledRoutes()` to fetch all SCHEDULED driver routes
+- Passes them to `MatchingService.match(request:against:)` to find compatible routes
+- Takes the best match (closest detour), calculates ETA and fare estimate
+- Calls `RideService.createRide(...)` to create the Ride record in DynamoDB
+- Throws `DispatchError.noDriverAvailable` if no routes match
+
+**AmplifyDispatchService** (stub, not active):
 - Would call the `dispatchRide` Lambda via AppSync
-- Returns the Ride that the Lambda created in DynamoDB
-- To activate: change `RideRequestViewModel`'s init to use `AmplifyDispatchService.shared`
+- Not yet configured
+
+---
+
+### `Services/DriverRouteService.swift` *(new)*
+**GraphQL CRUD for the `DriverRoute` DynamoDB table.**
+
+| Method | Operation | Description |
+|--------|-----------|-------------|
+| `createRoute(...)` | `createDriverRoute` mutation | Driver saves a new scheduled route |
+| `listScheduledRoutes()` | `listDriverRoutes` query filtered by status=SCHEDULED | Rider dispatch fetches all active routes |
+| `listRoutesForDriver(driverId:)` | `listDriverRoutes` filtered by driverId + status | Driver loads their own upcoming routes |
+| `updateRouteStatus(id:status:)` | `updateDriverRoute` mutation | Mark route as active/completed/cancelled |
+
+All calls go to the `DriverRoute` DynamoDB table via AppSync resolvers that were manually configured.
+
+---
+
+### `Services/MatchingService.swift` *(new)*
+**Pure Swift matching algorithm — no AWS calls.**
+
+`match(request:against:at:)` takes a `RideRequest` and a list of `DriverRoute` objects and returns the routes that match, sorted by detour distance (best first).
+
+Two checks per route:
+
+**Spatial check** — is the rider's pickup within 2 km of the driver's planned path?
+- Treats the driver's route as a straight line from start to destination
+- Calculates perpendicular distance from the pickup point to that line segment
+- Threshold: `maxDetourKm = 2.0`
+
+**Temporal check** — will the driver be near the pickup at the right time?
+- Estimates fraction of the route completed at the pickup point based on distance
+- Calculates ETA at pickup: `startTime + (routeDuration × fraction)`
+- Checks if the request time falls within `etaAtPickup ± timeFreedomMinutes`
+
+Helper methods:
+- `distanceToSegment(point:segStart:segEnd:)` — perpendicular km distance to a line segment
+- `haversineKm(from:to:)` — wraps `CLLocation.distance(from:)` and converts to km
 
 ---
 
@@ -460,6 +513,7 @@ Views bind to these properties — when the user types, the ViewModel updates au
 
 Key flows:
 - `signIn()` → calls `AuthService.signIn` → on success calls `UserService.getUser`
+  → if no DynamoDB record found, sets `needsOnboarding = true` instead of showing an error
   → returns `AppUser` to the view → view calls `coordinator.didSignIn(user)`
 - `signUp()` → calls `AuthService.signUp` → if confirmation needed, sets
   `needsConfirmation = true` → SignUpView shows the code entry field
@@ -467,6 +521,10 @@ Key flows:
 - `createUserRecord(role:)` → called from RoleSelectionView → calls
   `AuthService.signIn` + `UserService.createUser` → writes first record to
   `User-...-NONE` DynamoDB table
+
+**`needsOnboarding` flag**: If a user exists in Cognito but has no User record in DynamoDB
+(e.g. after a backend redeploy wipes the tables), `signIn()` sets `needsOnboarding = true`
+instead of crashing. `LoginView` then routes them to `RoleSelectionView` to recreate their profile.
 
 ---
 
@@ -481,8 +539,10 @@ State it holds:
 `requestRide(riderId:)` is the main action. Step by step:
 1. Validates origin + destination are set
 2. Calls `RideService.createRideRequest(...)` → writes to `RideRequest` DynamoDB table
-3. Calls `dispatchService.dispatch(request:)` → currently MockDispatchService
-   (or real Lambda if swapped)
+3. Calls `dispatchService.dispatch(request:)` → `RouteMatchDispatchService` (real matching)
+   - Fetches all SCHEDULED `DriverRoute` records from DynamoDB
+   - Runs `MatchingService.match(...)` to find spatially + temporally compatible routes
+   - Creates a `Ride` record with the best matched driver
 4. Sets `activeRide` with the returned Ride
 5. Calls `RideService.updateRideRequestStatus(id, status: .matched)`
 6. Starts a subscription: `RideService.subscribeToRideUpdates(riderId:)`
@@ -494,13 +554,22 @@ State it holds:
 ### `ViewModels/DriverViewModel.swift`
 **Drives the driver's entire flow.**
 
+State additions:
+- `scheduledRoutes: [DriverRoute]` — the driver's upcoming scheduled routes (expired ones are auto-removed)
+
+`loadScheduledRoutes(driverId:)`:
+- Called on view appear
+- Fetches all routes for the driver from DynamoDB, partitions into active vs expired in one pass
+- Sets `scheduledRoutes` — used to filter incoming ride requests and show route list in the UI
+- Marks expired routes as `.completed` concurrently via `withTaskGroup`
+
 `goOnline(driverId:)`:
 1. Sets `isOnline = true`
 2. Starts LocationService (GPS updates + publishing to DynamoDB)
 3. Calls `RideService.subscribeToNewRideRequests()`
    → opens WebSocket to AppSync
-   → any new REQUESTED RideRequest fires this subscription
-   → sets `pendingRequest` which shows the `IncomingRideCard`
+   → incoming REQUESTED RideRequests are filtered through `MatchingService.match`
+     against `scheduledRoutes` — only matching requests surface as `pendingRequest`
 
 `acceptRide(driverId:)`:
 1. Calls `RideService.createRide(...)` → creates Ride record in DynamoDB
@@ -527,6 +596,17 @@ State it holds:
 
 ---
 
+### `ViewModels/ScheduleRouteViewModel.swift` *(new)*
+**Drives the `ScheduleRouteView` form.**
+
+State: `startAddress`, `destAddress`, `startCoordinate`, `destCoordinate`, `startTime`, `endTime`, `timeFreedomMinutes`
+
+`canSchedule` — true only when both coordinates are set and `endTime > startTime`. Gates the submit button.
+
+`schedule(driverId:)` — calls `DriverRouteService.createRoute(...)` which writes to the `DriverRoute` DynamoDB table. Returns the created `DriverRoute` on success.
+
+---
+
 ### `Features/Auth/LoginView.swift`
 Simple form: email + password + Sign In button.
 
@@ -534,8 +614,10 @@ Tapping Sign In:
 1. Creates a `Task` (async work)
 2. Calls `vm.signIn()` on `AuthViewModel`
 3. If it returns an `AppUser` → calls `coordinator.didSignIn(user)`
-4. `AppCoordinator.route` changes to `.rider(user)` or `.driver(user)`
-5. `RootView`'s switch statement activates → map screen slides in
+4. If `vm.needsOnboarding == true` → fetches name from Cognito attributes via `AuthService.fetchName()`
+   → calls `coordinator.needsRoleSelection(...)` to recreate missing DynamoDB profile
+5. `AppCoordinator.route` changes to `.rider(user)` or `.driver(user)`
+6. `RootView`'s switch statement activates → map screen slides in
 
 Error handling: if sign-in fails, `vm.errorMessage` is set → red text appears below fields.
 
@@ -557,7 +639,8 @@ Two-phase form:
 ---
 
 ### `Features/Auth/RoleSelectionView.swift`
-Shown once after account creation. Two tappable cards: **Ride** and **Drive**.
+Shown once after account creation OR when an existing user has no DynamoDB record.
+Two tappable cards: **Ride** and **Drive**. Role can be changed later from the map screens.
 
 Tapping "Continue":
 1. Calls `vm.createUserRecord(role:)` on `AuthViewModel`
@@ -594,7 +677,8 @@ The `coordKey()` helper converts coordinates to strings for `onChange` tracking
 Layout:
 ```
 ┌─────────────────────┐
-│                     │
+│ Switch to Driver    │  ← topBarLeading toolbar button
+│              SignOut│  ← topBarTrailing toolbar button
 │    RideMapView      │  ← map fills screen
 │  (pins + route)     │
 │                     │
@@ -611,14 +695,19 @@ After a ride is requested, `requestVM.activeRide` becomes non-nil → `ActiveTri
 `fetchRoute()` uses `MKDirections` to draw the route polyline between pickup and dropoff.
 This calls Apple's Maps routing service (not AWS) — it's a free MapKit call.
 
+**"Switch to Driver" button** — calls `UserService.updateRole(userId:role:.driver)` then re-routes via coordinator. Role is persisted in the DynamoDB `User` record.
+
 ---
 
 ### `Features/Rider/RideRequestSheet.swift`
 **The bottom sheet where a rider enters pickup + destination.**
 
-Two text fields with live search powered by `MKLocalSearchCompleter`.
-As the user types, it queries Apple Maps for address completions.
-Tapping a result calls `MKLocalSearch` to get the exact coordinate.
+Two text fields with live search powered by `MKLocalSearch` (naturalLanguageQuery).
+As the user types, results (`[MKMapItem]`) come back with coordinates already included.
+Tapping a result sets both the address string and coordinate directly — no second lookup needed.
+
+**"Use Current Location" button** — uses `RiderLocationFetcher` to get GPS fix + reverse geocode,
+fills the pickup field automatically.
 
 Once both coordinates are set, the "Request Ride" button enables.
 Tapping it calls the `onConfirm` closure → `RideRequestViewModel.requestRide(riderId:)`.
@@ -631,20 +720,46 @@ Tapping it calls the `onConfirm` closure → `RideRequestViewModel.requestRide(r
 Layout:
 ```
 ┌─────────────────────┐
-│                     │
+│ Switch to Rider     │  ← topBarLeading toolbar button
+│              SignOut│  ← topBarTrailing toolbar button
 │    RideMapView      │
 │  (driver sees map)  │
 │                     │
 ├─────────────────────┤
-│  Online/Offline     │  ← toggle switch
-│  toggle + status    │
-│  OR IncomingRideCard│  ← when new request arrives
+│  No route:          │  ← "Schedule a Route" button
+│    Schedule Route   │
+│  Route scheduled:   │  ← shows route summary + online toggle
+│    start/dest/times │
+│  OR IncomingRideCard│  ← when matching request arrives
 │  OR Trip panel      │  ← when ride is active
 └─────────────────────┘
 ```
 
-The online toggle calls `vm.goOnline(driverId:)` / `vm.goOffline()`.
-When online, the driver's phone starts publishing GPS and listening for ride requests.
+On appear: calls `vm.loadScheduledRoute(driverId:)` to fetch any upcoming scheduled route.
+
+The online toggle only appears when a route is scheduled.
+When online, incoming ride requests are filtered against the scheduled route by `MatchingService`.
+
+**"Switch to Rider" button** — calls `UserService.updateRole(userId:role:.rider)` then re-routes via coordinator.
+
+**"Schedule Route" button** — opens `ScheduleRouteView` as a sheet. On completion calls `vm.addScheduledRoute(route)`.
+
+---
+
+### `Features/Driver/ScheduleRouteView.swift` *(new)*
+**Sheet where a driver schedules their planned route.**
+
+Fields:
+- Start location (text search + "Use Current Location" button)
+- Destination (text search)
+- Depart after (DatePicker)
+- Arrive by (DatePicker)
+- Time flexibility ±N min (Stepper, 5–60 min range)
+
+Search uses `MKLocalSearch` with `naturalLanguageQuery` — same approach as `RideRequestSheet`.
+The "Schedule Route" button is disabled until both coordinates are set and `endTime > startTime`.
+
+On submit → calls `ScheduleRouteViewModel.schedule(driverId:)` → AppSync `createDriverRoute` mutation → DynamoDB write → returns `DriverRoute` → `DriverMapView` calls `vm.addScheduledRoute(route)`.
 
 ---
 
@@ -694,11 +809,11 @@ AWSCognitoAuthPlugin   AWSAPIPlugin
      │                    │
      ▼                    ▼
 Cognito                AppSync GraphQL
-us-east-1_aiTnF9Rqz    chfd7pp3czfhlgumala4b5v5ke
+us-east-1_r10oPQX7k    eedcseipjbekpm7hzavlxcs6ve
      │                    │
-     │                    ├──► DynamoDB (5 tables)
+     │                    ├──► DynamoDB (5 Amplify tables + DriverRoute)
      │                    │
-     │                    ├──► Lambda (dispatchRide)
+     │                    ├──► Lambda (dispatchRide, not yet active)
      │                    │
      │                    └──► WebSocket (subscriptions)
      │
@@ -824,7 +939,7 @@ vm.createUserRecord(role: .rider) runs:
   ↓
   AppSync validates the JWT with Cognito
   AppSync resolver runs → writes item to DynamoDB:
-  Table: User-chfd7pp3czfhlgumala4b5v5ke-NONE
+  Table: User-eedcseipjbekpm7hzavlxcs6ve-NONE
   Item: { id: "a1b2c3d4...", email: "rider@email.com", name: "Aasheer", role: "RIDER", owner: "a1b2c3d4..." }
   ↓
   AppSync returns { id: "a1b2c3d4...", email: ..., name: ..., role: "RIDER" }
